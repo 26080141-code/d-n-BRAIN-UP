@@ -1,0 +1,141 @@
+{
+  "entities": {
+    "PlayerProfile": {
+      "title": "PlayerProfile",
+      "description": "Public-safe player ranking card with no PII (no email or phone).",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "displayName": { "type": "string", "minLength": 1, "maxLength": 40 },
+        "avatarHue": { "type": "number" },
+        "friendCode": { "type": "string", "minLength": 7, "maxLength": 7, "pattern": "^BR-[A-Z0-9]{4}$" },
+        "isPublic": { "type": "boolean" },
+        "brainIndex": { "type": "number" },
+        "logicScore": { "type": "number" },
+        "memoryScore": { "type": "number" },
+        "reflexScore": { "type": "number" },
+        "rankLevel": { "type": "number" },
+        "streak": { "type": "number" },
+        "totalWins2P": { "type": "number" },
+        "totalMatches2P": { "type": "number" },
+        "totalSessions": { "type": "number" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "uid",
+        "displayName",
+        "avatarHue",
+        "friendCode",
+        "isPublic",
+        "brainIndex",
+        "logicScore",
+        "memoryScore",
+        "reflexScore",
+        "rankLevel",
+        "streak",
+        "totalWins2P",
+        "totalMatches2P",
+        "totalSessions",
+        "updatedAt"
+      ]
+    },
+    "FriendRequest": {
+      "title": "FriendRequest",
+      "description": "Friend connection request and accepted friendship edge between two players.",
+      "type": "object",
+      "properties": {
+        "fromUid": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "toUid": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "fromName": { "type": "string", "minLength": 1, "maxLength": 40 },
+        "toName": { "type": "string", "minLength": 1, "maxLength": 40 },
+        "fromBrainIndex": { "type": "number" },
+        "toBrainIndex": { "type": "number" },
+        "participants": { "type": "array" },
+        "status": { "type": "string", "enum": ["pending", "accepted"] },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "fromUid",
+        "toUid",
+        "fromName",
+        "toName",
+        "fromBrainIndex",
+        "toBrainIndex",
+        "participants",
+        "status",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "MatchRoom": {
+      "title": "MatchRoom",
+      "description": "Real-time 2-player duel room supporting Caro PvP and seeded score races.",
+      "type": "object",
+      "properties": {
+        "code": { "type": "string", "minLength": 6, "maxLength": 6, "pattern": "^[A-Z0-9]{6}$" },
+        "gameId": { "type": "string", "enum": ["caro-ai", "stroop", "speed-math", "memory-grid"] },
+        "mode": { "type": "string", "enum": ["public", "friend"] },
+        "hostUid": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "hostName": { "type": "string", "minLength": 1, "maxLength": 40 },
+        "hostBrainIndex": { "type": "number" },
+        "guestUid": { "type": "string" },
+        "guestName": { "type": "string" },
+        "guestBrainIndex": { "type": "number" },
+        "invitedUid": { "type": "string" },
+        "participants": { "type": "array" },
+        "status": { "type": "string", "enum": ["waiting", "playing", "finished", "cancelled"] },
+        "seed": { "type": "number" },
+        "hostScore": { "type": "number" },
+        "guestScore": { "type": "number" },
+        "hostDone": { "type": "boolean" },
+        "guestDone": { "type": "boolean" },
+        "winnerUid": { "type": "string" },
+        "turnUid": { "type": "string" },
+        "caroBoard": { "type": "string", "minLength": 121, "maxLength": 121, "pattern": "^[012]{121}$" },
+        "lastMoveIdx": { "type": "number" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "code",
+        "gameId",
+        "mode",
+        "hostUid",
+        "hostName",
+        "hostBrainIndex",
+        "guestUid",
+        "guestName",
+        "guestBrainIndex",
+        "invitedUid",
+        "participants",
+        "status",
+        "seed",
+        "hostScore",
+        "guestScore",
+        "hostDone",
+        "guestDone",
+        "winnerUid",
+        "turnUid",
+        "caroBoard",
+        "lastMoveIdx",
+        "createdAt",
+        "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/profiles/{userId}": {
+      "schema": { "$ref": "#/entities/PlayerProfile" },
+      "description": "Public-safe player rank profiles used for friend lookup and global leaderboard."
+    },
+    "/friendRequests/{requestId}": {
+      "schema": { "$ref": "#/entities/FriendRequest" },
+      "description": "Friend invitations and accepted friendships scoped to two participants."
+    },
+    "/matches/{matchId}": {
+      "schema": { "$ref": "#/entities/MatchRoom" },
+      "description": "Real-time 2-player matchmaking and live head-to-head duel rooms."
+    }
+  }
+}

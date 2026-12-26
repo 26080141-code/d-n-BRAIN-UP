@@ -1,0 +1,279 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Global default-deny safety net
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // ---- Shared hardened primitives ----
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isVerifiedUser() {
+      return isSignedIn() && request.auth.token.email_verified == true;
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function isScoreInRange(val, maxVal) {
+      return val is number && val >= 0 && val <= maxVal;
+    }
+
+    // ---- Entity Validation Blueprints ----
+    function isValidProfile(data) {
+      return data.keys().hasAll([
+          'uid', 'displayName', 'avatarHue', 'friendCode', 'isPublic',
+          'brainIndex', 'logicScore', 'memoryScore', 'reflexScore',
+          'rankLevel', 'streak', 'totalWins2P', 'totalMatches2P',
+          'totalSessions', 'updatedAt'
+        ]) &&
+        data.keys().hasOnly([
+          'uid', 'displayName', 'avatarHue', 'friendCode', 'isPublic',
+          'brainIndex', 'logicScore', 'memoryScore', 'reflexScore',
+          'rankLevel', 'streak', 'totalWins2P', 'totalMatches2P',
+          'totalSessions', 'updatedAt'
+        ]) &&
+        isValidId(data.uid) &&
+        data.uid == request.auth.uid &&
+        data.displayName is string && data.displayName.size() >= 1 && data.displayName.size() <= 40 &&
+        data.avatarHue is number && data.avatarHue >= 0 && data.avatarHue <= 360 &&
+        data.friendCode is string && data.friendCode.size() == 7 && data.friendCode.matches('^BR-[A-Z0-9]{4}$') &&
+        data.isPublic is bool && data.isPublic == true &&
+        isScoreInRange(data.brainIndex, 1000) &&
+        isScoreInRange(data.logicScore, 1000) &&
+        isScoreInRange(data.memoryScore, 1000) &&
+        isScoreInRange(data.reflexScore, 1000) &&
+        data.rankLevel is number && data.rankLevel >= 1 && data.rankLevel <= 7 &&
+        isScoreInRange(data.streak, 10000) &&
+        isScoreInRange(data.totalWins2P, 100000) &&
+        isScoreInRange(data.totalMatches2P, 100000) &&
+        data.totalWins2P <= data.totalMatches2P &&
+        isScoreInRange(data.totalSessions, 1000000) &&
+        data.updatedAt is timestamp;
+    }
+
+    function isValidFriendRequest(data) {
+      return data.keys().hasAll([
+          'fromUid', 'toUid', 'fromName', 'toName',
+          'fromBrainIndex', 'toBrainIndex', 'participants',
+          'status', 'createdAt', 'updatedAt'
+        ]) &&
+        data.keys().hasOnly([
+          'fromUid', 'toUid', 'fromName', 'toName',
+          'fromBrainIndex', 'toBrainIndex', 'participants',
+          'status', 'createdAt', 'updatedAt'
+        ]) &&
+        isValidId(data.fromUid) &&
+        isValidId(data.toUid) &&
+        data.fromUid != data.toUid &&
+        data.fromName is string && data.fromName.size() >= 1 && data.fromName.size() <= 40 &&
+        data.toName is string && data.toName.size() >= 1 && data.toName.size() <= 40 &&
+        isScoreInRange(data.fromBrainIndex, 1000) &&
+        isScoreInRange(data.toBrainIndex, 1000) &&
+        data.participants is list &&
+        data.participants.size() == 2 &&
+        data.participants[0] is string &&
+        data.participants[1] is string &&
+        data.participants.hasAll([data.fromUid, data.toUid]) &&
+        data.status in ['pending', 'accepted'] &&
+        data.createdAt is timestamp &&
+        data.updatedAt is timestamp;
+    }
+
+    function isValidMatch(data) {
+      return data.keys().hasAll([
+          'code', 'gameId', 'mode', 'hostUid', 'hostName', 'hostBrainIndex',
+          'guestUid', 'guestName', 'guestBrainIndex', 'invitedUid',
+          'participants', 'status', 'seed', 'hostScore', 'guestScore',
+          'hostDone', 'guestDone', 'winnerUid', 'turnUid', 'caroBoard',
+          'lastMoveIdx', 'createdAt', 'updatedAt'
+        ]) &&
+        data.keys().hasOnly([
+          'code', 'gameId', 'mode', 'hostUid', 'hostName', 'hostBrainIndex',
+          'guestUid', 'guestName', 'guestBrainIndex', 'invitedUid',
+          'participants', 'status', 'seed', 'hostScore', 'guestScore',
+          'hostDone', 'guestDone', 'winnerUid', 'turnUid', 'caroBoard',
+          'lastMoveIdx', 'createdAt', 'updatedAt'
+        ]) &&
+        data.code is string && data.code.size() == 6 && data.code.matches('^[A-Z0-9]{6}$') &&
+        data.gameId in ['caro-ai', 'stroop', 'speed-math', 'memory-grid'] &&
+        data.mode in ['public', 'friend'] &&
+        isValidId(data.hostUid) &&
+        data.hostName is string && data.hostName.size() >= 1 && data.hostName.size() <= 40 &&
+        isScoreInRange(data.hostBrainIndex, 1000) &&
+        (data.guestUid == null || isValidId(data.guestUid)) &&
+        (data.guestName == null || (data.guestName is string && data.guestName.size() >= 1 && data.guestName.size() <= 40)) &&
+        isScoreInRange(data.guestBrainIndex, 1000) &&
+        (data.invitedUid == null || isValidId(data.invitedUid)) &&
+        data.participants is list &&
+        data.participants.size() >= 1 &&
+        data.participants.size() <= 2 &&
+        data.participants[0] is string &&
+        (data.participants.size() == 1 || data.participants[1] is string) &&
+        data.status in ['waiting', 'playing', 'finished', 'cancelled'] &&
+        data.seed is number && data.seed >= 1 && data.seed <= 2147483647 &&
+        isScoreInRange(data.hostScore, 5000) &&
+        isScoreInRange(data.guestScore, 5000) &&
+        data.hostDone is bool &&
+        data.guestDone is bool &&
+        (data.winnerUid == null || data.winnerUid == 'draw' || isValidId(data.winnerUid)) &&
+        (data.turnUid == null || isValidId(data.turnUid)) &&
+        data.caroBoard is string && data.caroBoard.size() == 121 && data.caroBoard.matches('^[012]{121}$') &&
+        data.lastMoveIdx is number && data.lastMoveIdx >= -1 && data.lastMoveIdx <= 120 &&
+        data.createdAt is timestamp &&
+        data.updatedAt is timestamp;
+    }
+
+    // ---- 1. Public-Safe Player Profiles (No PII) ----
+    match /profiles/{userId} {
+      allow get: if isSignedIn() && isValidId(userId) && existing().isPublic == true;
+      allow list: if isSignedIn() && existing().isPublic == true;
+      allow create: if isVerifiedUser() &&
+        isValidId(userId) &&
+        userId == request.auth.uid &&
+        isValidProfile(incoming()) &&
+        incoming().updatedAt == request.time;
+      allow update: if isVerifiedUser() &&
+        isValidId(userId) &&
+        userId == request.auth.uid &&
+        isValidProfile(incoming()) &&
+        incoming().uid == existing().uid &&
+        incoming().friendCode == existing().friendCode &&
+        incoming().isPublic == existing().isPublic &&
+        incoming().updatedAt == request.time &&
+        incoming().diff(existing()).affectedKeys().hasOnly([
+          'displayName', 'avatarHue', 'brainIndex', 'logicScore',
+          'memoryScore', 'reflexScore', 'rankLevel', 'streak',
+          'totalWins2P', 'totalMatches2P', 'totalSessions', 'updatedAt'
+        ]);
+      allow delete: if false;
+    }
+
+    // ---- 2. Friend Requests & Accepted Friendships ----
+    match /friendRequests/{requestId} {
+      allow get: if isSignedIn() &&
+        isValidId(requestId) &&
+        request.auth.uid in existing().participants;
+      allow list: if isSignedIn() &&
+        request.auth.uid in existing().participants;
+      allow create: if isVerifiedUser() &&
+        isValidId(requestId) &&
+        isValidFriendRequest(incoming()) &&
+        incoming().fromUid == request.auth.uid &&
+        incoming().status == 'pending' &&
+        incoming().createdAt == request.time &&
+        incoming().updatedAt == request.time &&
+        exists(/databases/$(database)/documents/profiles/$(incoming().toUid));
+      allow update: if isVerifiedUser() &&
+        isValidId(requestId) &&
+        isValidFriendRequest(incoming()) &&
+        existing().status == 'pending' &&
+        request.auth.uid == existing().toUid &&
+        incoming().status == 'accepted' &&
+        incoming().fromUid == existing().fromUid &&
+        incoming().toUid == existing().toUid &&
+        incoming().participants == existing().participants &&
+        incoming().createdAt == existing().createdAt &&
+        incoming().updatedAt == request.time &&
+        incoming().diff(existing()).affectedKeys().hasOnly(['status', 'updatedAt']);
+      allow delete: if isVerifiedUser() &&
+        isValidId(requestId) &&
+        request.auth.uid in existing().participants;
+    }
+
+    // ---- 3. Real-Time 2-Player Match Rooms ----
+    match /matches/{matchId} {
+      allow get: if isSignedIn() &&
+        isValidId(matchId) &&
+        (
+          existing().mode == 'public' ||
+          request.auth.uid in existing().participants ||
+          existing().invitedUid == request.auth.uid
+        );
+      allow list: if isSignedIn() &&
+        (
+          (existing().mode == 'public' && existing().status == 'waiting') ||
+          request.auth.uid in existing().participants ||
+          existing().invitedUid == request.auth.uid
+        );
+      allow create: if isVerifiedUser() &&
+        isValidId(matchId) &&
+        isValidMatch(incoming()) &&
+        incoming().hostUid == request.auth.uid &&
+        incoming().guestUid == null &&
+        incoming().status == 'waiting' &&
+        incoming().winnerUid == null &&
+        incoming().hostScore == 0 &&
+        incoming().guestScore == 0 &&
+        incoming().hostDone == false &&
+        incoming().guestDone == false &&
+        incoming().lastMoveIdx == -1 &&
+        incoming().participants.size() == 1 &&
+        incoming().participants[0] == request.auth.uid &&
+        incoming().createdAt == request.time &&
+        incoming().updatedAt == request.time;
+      allow update: if isVerifiedUser() &&
+        isValidId(matchId) &&
+        isValidMatch(incoming()) &&
+        existing().status != 'finished' &&
+        existing().status != 'cancelled' &&
+        incoming().hostUid == existing().hostUid &&
+        incoming().gameId == existing().gameId &&
+        incoming().code == existing().code &&
+        incoming().mode == existing().mode &&
+        incoming().seed == existing().seed &&
+        incoming().invitedUid == existing().invitedUid &&
+        incoming().createdAt == existing().createdAt &&
+        incoming().updatedAt == request.time &&
+        (
+          // Action 1: Join waiting match
+          (
+            existing().status == 'waiting' &&
+            request.auth.uid != existing().hostUid &&
+            (existing().mode == 'public' || existing().invitedUid == request.auth.uid) &&
+            incoming().guestUid == request.auth.uid &&
+            incoming().status == 'playing' &&
+            incoming().participants.size() == 2 &&
+            incoming().participants.hasAll([existing().hostUid, request.auth.uid]) &&
+            incoming().diff(existing()).affectedKeys().hasOnly([
+              'guestUid', 'guestName', 'guestBrainIndex', 'participants',
+              'status', 'turnUid', 'updatedAt'
+            ])
+          ) ||
+          // Action 2: Active gameplay update (Caro move or score race progress/finish)
+          (
+            existing().status == 'playing' &&
+            request.auth.uid in existing().participants &&
+            incoming().guestUid == existing().guestUid &&
+            incoming().participants == existing().participants &&
+            incoming().diff(existing()).affectedKeys().hasOnly([
+              'hostScore', 'guestScore', 'hostDone', 'guestDone',
+              'caroBoard', 'lastMoveIdx', 'turnUid', 'status',
+              'winnerUid', 'updatedAt'
+            ])
+          ) ||
+          // Action 3: Host cancels waiting room
+          (
+            existing().status == 'waiting' &&
+            request.auth.uid == existing().hostUid &&
+            incoming().status == 'cancelled' &&
+            incoming().diff(existing()).affectedKeys().hasOnly(['status', 'updatedAt'])
+          )
+        );
+      allow delete: if false;
+    }
+  }
+}

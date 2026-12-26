@@ -1,0 +1,3527 @@
+{
+  "học": [
+    "sinh",
+    "tập",
+    "bổng",
+    "hành",
+    "hỏi",
+    "trò",
+    "viện",
+    "phí",
+    "lực"
+  ],
+  "sinh": [
+    "viên",
+    "nhật",
+    "sống",
+    "thái",
+    "vật",
+    "học",
+    "lực",
+    "hoạt",
+    "tồn",
+    "động"
+  ],
+  "tập": [
+    "thể",
+    "trung",
+    "luyện",
+    "đoàn",
+    "tính",
+    "làm",
+    "sự"
+  ],
+  "bổng": [
+    "lộc",
+    "dưng"
+  ],
+  "hành": [
+    "trình",
+    "động",
+    "khách",
+    "chính",
+    "nghề",
+    "quân"
+  ],
+  "hỏi": [
+    "thăm",
+    "han",
+    "đáp"
+  ],
+  "trò": [
+    "chơi",
+    "chuyện",
+    "đùa"
+  ],
+  "viện": [
+    "trưởng",
+    "phí",
+    "dưỡng"
+  ],
+  "phí": [
+    "tổn",
+    "công",
+    "dụng",
+    "phạm"
+  ],
+  "lực": [
+    "lượng",
+    "sĩ",
+    "học",
+    "điền"
+  ],
+  "viên": [
+    "mãn",
+    "chức",
+    "kẹo",
+    "đạn"
+  ],
+  "nhật": [
+    "ký",
+    "thực",
+    "báo",
+    "quang"
+  ],
+  "sống": [
+    "động",
+    "còn",
+    "khỏe",
+    "thật",
+    "sót"
+  ],
+  "thái": [
+    "độ",
+    "dương",
+    "hòa",
+    "bình"
+  ],
+  "vật": [
+    "chất",
+    "lý",
+    "tư",
+    "nuôi",
+    "dụng"
+  ],
+  "hoạt": [
+    "động",
+    "hình",
+    "bát",
+    "chất"
+  ],
+  "tồn": [
+    "tại",
+    "kho",
+    "đọng"
+  ],
+  "động": [
+    "lực",
+    "vật",
+    "viên",
+    "tác",
+    "đất",
+    "lòng"
+  ],
+  "thể": [
+    "thao",
+    "dục",
+    "chất",
+    "hiện",
+    "tích",
+    "lực"
+  ],
+  "trung": [
+    "tâm",
+    "thực",
+    "bình",
+    "thu",
+    "thành",
+    "niên"
+  ],
+  "luyện": [
+    "tập",
+    "thi",
+    "công",
+    "giọng"
+  ],
+  "đoàn": [
+    "kết",
+    "viên",
+    "tụ",
+    "quân"
+  ],
+  "tính": [
+    "cách",
+    "toán",
+    "tình",
+    "năng",
+    "chất"
+  ],
+  "làm": [
+    "việc",
+    "quen",
+    "giàu",
+    "bạn",
+    "thơ",
+    "chủ"
+  ],
+  "sự": [
+    "kiện",
+    "nghiệp",
+    "thật",
+    "tình",
+    "cố"
+  ],
+  "lộc": [
+    "non",
+    "lá",
+    "trời"
+  ],
+  "trình": [
+    "độ",
+    "bày",
+    "diễn",
+    "tự"
+  ],
+  "khách": [
+    "sạn",
+    "hàng",
+    "mời",
+    "quan",
+    "sáo"
+  ],
+  "chính": [
+    "trực",
+    "thức",
+    "xác",
+    "đáng",
+    "sách"
+  ],
+  "nghề": [
+    "nghiệp",
+    "phụ",
+    "giáo"
+  ],
+  "thăm": [
+    "hỏi",
+    "nhà",
+    "dò",
+    "viếng"
+  ],
+  "đáp": [
+    "án",
+    "lời",
+    "ứng",
+    "lễ"
+  ],
+  "chơi": [
+    "đùa",
+    "bời",
+    "vơi",
+    "xuân"
+  ],
+  "chuyện": [
+    "vui",
+    "trò",
+    "cười",
+    "đời",
+    "nhỏ"
+  ],
+  "đùa": [
+    "giỡn",
+    "vui",
+    "cợt"
+  ],
+  "trưởng": [
+    "thành",
+    "nhóm",
+    "phòng",
+    "lớp"
+  ],
+  "dưỡng": [
+    "chất",
+    "sinh",
+    "khí",
+    "tâm"
+  ],
+  "tổn": [
+    "thương",
+    "hại",
+    "thất"
+  ],
+  "công": [
+    "việc",
+    "bằng",
+    "tâm",
+    "dân",
+    "viên",
+    "chúa",
+    "nghệ",
+    "ty"
+  ],
+  "dụng": [
+    "cụ",
+    "tâm",
+    "ý",
+    "tình"
+  ],
+  "lượng": [
+    "giác",
+    "tử",
+    "sức",
+    "lớn"
+  ],
+  "ký": [
+    "ức",
+    "tự",
+    "tên",
+    "giả"
+  ],
+  "thực": [
+    "tế",
+    "phẩm",
+    "hành",
+    "hiện",
+    "tại",
+    "lực"
+  ],
+  "báo": [
+    "cáo",
+    "chí",
+    "hiệu",
+    "thức",
+    "mộng"
+  ],
+  "quang": [
+    "cảnh",
+    "minh",
+    "học",
+    "hợp"
+  ],
+  "còn": [
+    "lại",
+    "nguyên",
+    "trẻ"
+  ],
+  "khỏe": [
+    "mạnh",
+    "khoắn",
+    "đẹp"
+  ],
+  "thật": [
+    "lòng",
+    "thà",
+    "sự",
+    "tình"
+  ],
+  "độ": [
+    "lượng",
+    "dốc",
+    "tuổi",
+    "ẩm",
+    "ấm"
+  ],
+  "dương": [
+    "cầm",
+    "tính",
+    "sáng"
+  ],
+  "hòa": [
+    "bình",
+    "nhã",
+    "hợp",
+    "đồng",
+    "giải",
+    "nhạc"
+  ],
+  "bình": [
+    "minh",
+    "yên",
+    "an",
+    "tĩnh",
+    "thường",
+    "tâm",
+    "phàm",
+    "hoa"
+  ],
+  "chất": [
+    "lượng",
+    "phác",
+    "liệu",
+    "xám"
+  ],
+  "lý": [
+    "tưởng",
+    "do",
+    "luận",
+    "thuyết",
+    "tính"
+  ],
+  "tư": [
+    "duy",
+    "tưởng",
+    "cách",
+    "vấn",
+    "liệu"
+  ],
+  "nuôi": [
+    "dưỡng",
+    "trồng",
+    "lớn"
+  ],
+  "hình": [
+    "ảnh",
+    "thức",
+    "dạng",
+    "học",
+    "tượng",
+    "tròn"
+  ],
+  "tác": [
+    "phẩm",
+    "động",
+    "dụng",
+    "giả",
+    "nghiệp"
+  ],
+  "đất": [
+    "nước",
+    "liền",
+    "đai",
+    "màu",
+    "vườn"
+  ],
+  "lòng": [
+    "tốt",
+    "thành",
+    "đường",
+    "tin"
+  ],
+  "thao": [
+    "tác",
+    "thức",
+    "trường"
+  ],
+  "dục": [
+    "vọng",
+    "dã"
+  ],
+  "hiện": [
+    "đại",
+    "tại",
+    "hình",
+    "tượng",
+    "thực"
+  ],
+  "tích": [
+    "cực",
+    "lũy",
+    "chất",
+    "hợp",
+    "đức"
+  ],
+  "tâm": [
+    "hồn",
+    "trạng",
+    "lý",
+    "giao",
+    "tình",
+    "tư",
+    "sự",
+    "đắc"
+  ],
+  "thành": [
+    "công",
+    "phố",
+    "tâm",
+    "viên",
+    "tích",
+    "quả"
+  ],
+  "niên": [
+    "đại",
+    "hạn",
+    "thiếu"
+  ],
+  "thi": [
+    "đấu",
+    "cử",
+    "nhân",
+    "đua",
+    "tài"
+  ],
+  "giọng": [
+    "hát",
+    "nói",
+    "cười",
+    "điệu"
+  ],
+  "kết": [
+    "quả",
+    "nối",
+    "bạn",
+    "hợp",
+    "tinh",
+    "thúc"
+  ],
+  "tụ": [
+    "họp",
+    "tập",
+    "điểm"
+  ],
+  "cách": [
+    "mạng",
+    "thức",
+    "điệu",
+    "sống"
+  ],
+  "toán": [
+    "học",
+    "đố",
+    "tử"
+  ],
+  "tình": [
+    "bạn",
+    "yêu",
+    "cảm",
+    "thương",
+    "người",
+    "huống"
+  ],
+  "năng": [
+    "lượng",
+    "động",
+    "lực",
+    "suất",
+    "khiếu"
+  ],
+  "việc": [
+    "làm",
+    "nhà",
+    "tốt",
+    "riêng"
+  ],
+  "quen": [
+    "thuộc",
+    "biết",
+    "mặt",
+    "thói"
+  ],
+  "giàu": [
+    "có",
+    "sang",
+    "mạnh",
+    "tình"
+  ],
+  "bạn": [
+    "bè",
+    "thân",
+    "đời",
+    "học",
+    "tình"
+  ],
+  "thơ": [
+    "mộng",
+    "văn",
+    "ca",
+    "ngây"
+  ],
+  "chủ": [
+    "động",
+    "nhật",
+    "tịch",
+    "yếu",
+    "nhân",
+    "đề"
+  ],
+  "kiện": [
+    "toàn",
+    "hàng",
+    "tướng"
+  ],
+  "nghiệp": [
+    "dư",
+    "vụ",
+    "lớn"
+  ],
+  "mời": [
+    "chào",
+    "gọi",
+    "khách"
+  ],
+  "quan": [
+    "tâm",
+    "sát",
+    "hệ",
+    "trọng",
+    "điểm",
+    "niệm"
+  ],
+  "trực": [
+    "tiếp",
+    "tuyến",
+    "giác",
+    "nhật"
+  ],
+  "thức": [
+    "ăn",
+    "uống",
+    "tỉnh",
+    "dậy",
+    "đêm",
+    "thời"
+  ],
+  "xác": [
+    "nhận",
+    "minh",
+    "định",
+    "suất"
+  ],
+  "đáng": [
+    "yêu",
+    "tin",
+    "kính",
+    "quý",
+    "tiếc"
+  ],
+  "sách": [
+    "vở",
+    "báo",
+    "truyện",
+    "hay",
+    "giáo"
+  ],
+  "giáo": [
+    "viên",
+    "dục",
+    "trình",
+    "sư",
+    "án"
+  ],
+  "nhà": [
+    "cửa",
+    "trường",
+    "sách",
+    "hàng",
+    "văn",
+    "máy",
+    "thơ",
+    "vườn"
+  ],
+  "dò": [
+    "tìm",
+    "đường",
+    "xét",
+    "hỏi"
+  ],
+  "án": [
+    "lệnh",
+    "mạng",
+    "tù"
+  ],
+  "lời": [
+    "nói",
+    "chào",
+    "hứa",
+    "chúc",
+    "khuyên",
+    "khen",
+    "mời"
+  ],
+  "ứng": [
+    "dụng",
+    "xử",
+    "tuyển",
+    "cứu",
+    "phó"
+  ],
+  "vui": [
+    "vẻ",
+    "tươi",
+    "mừng",
+    "chơi",
+    "tính",
+    "nhộn"
+  ],
+  "cười": [
+    "nói",
+    "vui",
+    "tươi",
+    "duyên",
+    "mỉm"
+  ],
+  "đời": [
+    "sống",
+    "thường",
+    "người",
+    "tư"
+  ],
+  "nhỏ": [
+    "bé",
+    "nhắn",
+    "nhặt",
+    "giọt",
+    "nhẹ"
+  ],
+  "nhóm": [
+    "trưởng",
+    "bạn",
+    "họp"
+  ],
+  "phòng": [
+    "học",
+    "ngủ",
+    "khách",
+    "tập",
+    "bệnh",
+    "trống"
+  ],
+  "lớp": [
+    "học",
+    "trưởng",
+    "mầm",
+    "người"
+  ],
+  "khí": [
+    "chất",
+    "thế",
+    "hậu",
+    "trời",
+    "tượng"
+  ],
+  "thương": [
+    "yêu",
+    "nhớ",
+    "người",
+    "hại",
+    "mến",
+    "tình"
+  ],
+  "hại": [
+    "người",
+    "não",
+    "sức"
+  ],
+  "bằng": [
+    "lòng",
+    "hữu",
+    "chứng",
+    "phẳng"
+  ],
+  "dân": [
+    "cư",
+    "chủ",
+    "gian",
+    "tộc",
+    "số"
+  ],
+  "nghệ": [
+    "thuật",
+    "sĩ",
+    "nhân",
+    "tinh"
+  ],
+  "cụ": [
+    "thể",
+    "già",
+    "lớn"
+  ],
+  "ý": [
+    "tưởng",
+    "nghĩa",
+    "thức",
+    "kiến",
+    "định",
+    "tình"
+  ],
+  "sĩ": [
+    "quan",
+    "diện",
+    "số"
+  ],
+  "ức": [
+    "chế",
+    "hiếp"
+  ],
+  "tự": [
+    "tin",
+    "do",
+    "nhiên",
+    "lực",
+    "hào",
+    "giác",
+    "chủ"
+  ],
+  "tên": [
+    "tuổi",
+    "lửa",
+    "sách"
+  ],
+  "giả": [
+    "định",
+    "tạo",
+    "mạo",
+    "tưởng"
+  ],
+  "tế": [
+    "nhị",
+    "bào",
+    "tự"
+  ],
+  "phẩm": [
+    "chất",
+    "giá",
+    "hạnh",
+    "màu"
+  ],
+  "cáo": [
+    "giác",
+    "bệnh",
+    "phó"
+  ],
+  "chí": [
+    "hướng",
+    "công",
+    "tình",
+    "thân",
+    "lý"
+  ],
+  "hiệu": [
+    "quả",
+    "trưởng",
+    "lực",
+    "ứng",
+    "sách"
+  ],
+  "mộng": [
+    "mơ",
+    "tưởng",
+    "đẹp"
+  ],
+  "cảnh": [
+    "đẹp",
+    "sắc",
+    "quan",
+    "báo",
+    "giác"
+  ],
+  "minh": [
+    "bạch",
+    "họa",
+    "chứng",
+    "mẫn",
+    "tinh"
+  ],
+  "hợp": [
+    "tác",
+    "đồng",
+    "lý",
+    "tình",
+    "lực",
+    "lệ",
+    "thức"
+  ],
+  "lại": [
+    "gần",
+    "nhà",
+    "sức"
+  ],
+  "nguyên": [
+    "nhân",
+    "chất",
+    "tắc",
+    "bản",
+    "vẹn"
+  ],
+  "trẻ": [
+    "em",
+    "con",
+    "trung",
+    "đẹp",
+    "khỏe"
+  ],
+  "mạnh": [
+    "mẽ",
+    "khỏe",
+    "dạn",
+    "tay"
+  ],
+  "đẹp": [
+    "đẽ",
+    "mắt",
+    "trai",
+    "lòng",
+    "đôi",
+    "tươi"
+  ],
+  "nhã": [
+    "nhặn",
+    "tính",
+    "độ"
+  ],
+  "đồng": [
+    "hành",
+    "đội",
+    "lòng",
+    "hồ",
+    "nghiệp",
+    "tình",
+    "cảm"
+  ],
+  "giải": [
+    "pháp",
+    "quyết",
+    "thưởng",
+    "trí",
+    "thích",
+    "mã"
+  ],
+  "nhạc": [
+    "sĩ",
+    "điệu",
+    "cụ",
+    "phẩm",
+    "hội",
+    "nền"
+  ],
+  "yên": [
+    "bình",
+    "tĩnh",
+    "vui",
+    "lòng",
+    "ổn"
+  ],
+  "an": [
+    "toàn",
+    "tâm",
+    "nhàn",
+    "bình",
+    "lành",
+    "ninh"
+  ],
+  "tĩnh": [
+    "tâm",
+    "lặng",
+    "điện",
+    "mạch"
+  ],
+  "thường": [
+    "ngày",
+    "xuyên",
+    "trực",
+    "tình",
+    "dân"
+  ],
+  "hoa": [
+    "quả",
+    "hồng",
+    "tươi",
+    "viên",
+    "lá",
+    "đăng",
+    "sắc",
+    "giấy"
+  ],
+  "màu": [
+    "sắc",
+    "xanh",
+    "đỏ",
+    "vàng",
+    "tím",
+    "tươi",
+    "mè"
+  ],
+  "tưởng": [
+    "tượng",
+    "nhớ",
+    "niệm",
+    "thưởng"
+  ],
+  "do": [
+    "dự",
+    "vậy"
+  ],
+  "luận": [
+    "điểm",
+    "văn",
+    "bàn",
+    "lý"
+  ],
+  "thuyết": [
+    "trình",
+    "phục",
+    "minh",
+    "giảng"
+  ],
+  "duy": [
+    "nhất",
+    "trì",
+    "tâm"
+  ],
+  "vấn": [
+    "đề",
+    "đáp",
+    "vương"
+  ],
+  "liệu": [
+    "pháp",
+    "lượng"
+  ],
+  "ảnh": [
+    "hưởng",
+    "đẹp",
+    "màu",
+    "viện"
+  ],
+  "dạng": [
+    "thức",
+    "hình",
+    "chữ"
+  ],
+  "tượng": [
+    "trưng",
+    "đài",
+    "hình"
+  ],
+  "nước": [
+    "mắt",
+    "ngọt",
+    "biển",
+    "hoa",
+    "suối",
+    "mát",
+    "ngoài"
+  ],
+  "đai": [
+    "ốc",
+    "lưng"
+  ],
+  "vườn": [
+    "hoa",
+    "cây",
+    "trái",
+    "tược",
+    "xanh"
+  ],
+  "tốt": [
+    "đẹp",
+    "bụng",
+    "tính",
+    "lành",
+    "lực"
+  ],
+  "tin": [
+    "tưởng",
+    "tức",
+    "nhắn",
+    "vui",
+    "cậy"
+  ],
+  "trường": [
+    "học",
+    "lớp",
+    "đời",
+    "thi",
+    "sơn"
+  ],
+  "đại": [
+    "học",
+    "dương",
+    "bàng",
+    "diện",
+    "cảnh",
+    "lộ"
+  ],
+  "cực": [
+    "kỳ",
+    "đại",
+    "tính",
+    "lạc"
+  ],
+  "hồn": [
+    "nhiên",
+    "thơ",
+    "cốt"
+  ],
+  "trạng": [
+    "thái",
+    "nguyên",
+    "tình"
+  ],
+  "giao": [
+    "tiếp",
+    "thông",
+    "lưu",
+    "hợp",
+    "bài",
+    "ước"
+  ],
+  "phố": [
+    "phường",
+    "cổ",
+    "xá",
+    "đêm",
+    "thị"
+  ],
+  "quả": [
+    "ngọt",
+    "bóng",
+    "cam",
+    "táo",
+    "đào",
+    "thật",
+    "quyết"
+  ],
+  "đấu": [
+    "trí",
+    "trường",
+    "tranh",
+    "giá",
+    "bóng"
+  ],
+  "hát": [
+    "hay",
+    "hò",
+    "ru",
+    "mừng"
+  ],
+  "nói": [
+    "chuyện",
+    "cười",
+    "thật",
+    "nhỏ",
+    "hay"
+  ],
+  "điệu": [
+    "bộ",
+    "nhạc",
+    "đà",
+    "hát"
+  ],
+  "nối": [
+    "từ",
+    "tiếp",
+    "liền",
+    "dài",
+    "vòng"
+  ],
+  "tinh": [
+    "thần",
+    "tế",
+    "tú",
+    "anh",
+    "nghịch",
+    "khôi"
+  ],
+  "thúc": [
+    "đẩy",
+    "giục",
+    "đợi"
+  ],
+  "họp": [
+    "mặt",
+    "nhóm",
+    "bàn"
+  ],
+  "điểm": [
+    "số",
+    "tâm",
+    "danh",
+    "cao",
+    "tốt",
+    "sáng",
+    "đến"
+  ],
+  "mạng": [
+    "lưới",
+    "sống",
+    "điện",
+    "thông"
+  ],
+  "cảm": [
+    "xúc",
+    "giác",
+    "ơn",
+    "thông",
+    "tình",
+    "nhận",
+    "hứng"
+  ],
+  "người": [
+    "bạn",
+    "thân",
+    "đẹp",
+    "dân",
+    "nhà",
+    "tốt",
+    "lớn"
+  ],
+  "suất": [
+    "ăn",
+    "điện"
+  ],
+  "khiếu": [
+    "nại",
+    "hát"
+  ],
+  "thuộc": [
+    "lòng",
+    "tính",
+    "bài"
+  ],
+  "biết": [
+    "ơn",
+    "điều",
+    "chừng",
+    "tuốt"
+  ],
+  "mặt": [
+    "trời",
+    "trăng",
+    "đất",
+    "phố",
+    "bàn",
+    "mày",
+    "tiền"
+  ],
+  "sang": [
+    "trọng",
+    "năm",
+    "trang",
+    "tên"
+  ],
+  "văn": [
+    "hóa",
+    "chương",
+    "nghệ",
+    "bản",
+    "minh",
+    "phòng",
+    "học"
+  ],
+  "ca": [
+    "sĩ",
+    "hát",
+    "nhạc",
+    "dao",
+    "múa",
+    "ngợi"
+  ],
+  "ngây": [
+    "thơ",
+    "ngất",
+    "người"
+  ],
+  "đề": [
+    "tài",
+    "bài",
+    "xuất",
+    "mục",
+    "án"
+  ],
+  "cửa": [
+    "sổ",
+    "nhà",
+    "hàng",
+    "khẩu",
+    "ra",
+    "vào"
+  ],
+  "hàng": [
+    "ngày",
+    "hóa",
+    "đầu",
+    "xóm",
+    "cây",
+    "rào"
+  ],
+  "máy": [
+    "tính",
+    "bay",
+    "ảnh",
+    "móc",
+    "điện",
+    "lạnh"
+  ],
+  "sát": [
+    "cánh",
+    "sườn",
+    "nhau"
+  ],
+  "hệ": [
+    "thống",
+    "quả",
+    "số"
+  ],
+  "trọng": [
+    "tâm",
+    "điểm",
+    "lượng",
+    "tài",
+    "trách"
+  ],
+  "niệm": [
+    "tưởng",
+    "lành",
+    "khúc"
+  ],
+  "tiếp": [
+    "tục",
+    "theo",
+    "nối",
+    "sức",
+    "tân",
+    "thu"
+  ],
+  "tuyến": [
+    "đường",
+    "trên",
+    "đầu"
+  ],
+  "giác": [
+    "quan",
+    "ngộ",
+    "mạc"
+  ],
+  "ăn": [
+    "uống",
+    "mừng",
+    "ý",
+    "nói",
+    "chơi",
+    "học",
+    "sáng",
+    "ngon"
+  ],
+  "uống": [
+    "nước",
+    "trà",
+    "thuốc"
+  ],
+  "dậy": [
+    "sớm",
+    "sóng",
+    "lửa"
+  ],
+  "đêm": [
+    "đông",
+    "trăng",
+    "khuya",
+    "hè",
+    "tối",
+    "đen"
+  ],
+  "thời": [
+    "gian",
+    "điểm",
+    "tiết",
+    "trang",
+    "cuộc",
+    "kỳ",
+    "đại"
+  ],
+  "nhận": [
+    "thức",
+    "xét",
+    "biết",
+    "quà",
+    "lời",
+    "định"
+  ],
+  "định": [
+    "hướng",
+    "nghĩa",
+    "tâm",
+    "tính",
+    "luật",
+    "mệnh"
+  ],
+  "yêu": [
+    "thương",
+    "đời",
+    "quý",
+    "cầu",
+    "mến",
+    "nhau"
+  ],
+  "kính": [
+    "trọng",
+    "yêu",
+    "màu",
+    "mắt",
+    "râm"
+  ],
+  "quý": [
+    "giá",
+    "báu",
+    "tộc",
+    "trọng",
+    "nhất"
+  ],
+  "vở": [
+    "viết",
+    "kịch",
+    "học",
+    "bài"
+  ],
+  "truyện": [
+    "tranh",
+    "ngắn",
+    "cười",
+    "hay",
+    "kể"
+  ],
+  "hay": [
+    "ho",
+    "lắm",
+    "làm"
+  ],
+  "chào": [
+    "mừng",
+    "hỏi",
+    "đón",
+    "buổi"
+  ],
+  "hứa": [
+    "hẹn",
+    "lời"
+  ],
+  "chúc": [
+    "mừng",
+    "tết",
+    "phúc",
+    "thọ"
+  ],
+  "khuyên": [
+    "nhủ",
+    "răn",
+    "bảo"
+  ],
+  "khen": [
+    "thưởng",
+    "ngợi",
+    "tặng"
+  ],
+  "xử": [
+    "lý",
+    "trí",
+    "sự",
+    "thế"
+  ],
+  "tươi": [
+    "đẹp",
+    "vui",
+    "sáng",
+    "cười",
+    "tỉnh",
+    "trẻ"
+  ],
+  "mừng": [
+    "vui",
+    "tuổi",
+    "thọ",
+    "lễ"
+  ],
+  "bé": [
+    "nhỏ",
+    "bỏng",
+    "ngoan",
+    "con"
+  ],
+  "nhẹ": [
+    "nhàng",
+    "tay",
+    "lòng",
+    "bước"
+  ],
+  "ngủ": [
+    "ngon",
+    "say",
+    "trưa",
+    "dậy"
+  ],
+  "bệnh": [
+    "viện",
+    "nhân",
+    "tình",
+    "án"
+  ],
+  "trống": [
+    "rỗng",
+    "đồng",
+    "vắng",
+    "mái"
+  ],
+  "mầm": [
+    "non",
+    "xanh",
+    "cây",
+    "bệnh"
+  ],
+  "trời": [
+    "xanh",
+    "đẹp",
+    "đất",
+    "cao",
+    "mưa",
+    "nắng",
+    "mây",
+    "sáng"
+  ],
+  "nhớ": [
+    "nhung",
+    "lại",
+    "nhà",
+    "đời",
+    "ơn",
+    "bài"
+  ],
+  "lành": [
+    "mạnh",
+    "tính",
+    "lặn",
+    "nghề"
+  ],
+  "sáng": [
+    "tạo",
+    "tỏ",
+    "suốt",
+    "sớm",
+    "đẹp",
+    "bừng",
+    "lòng",
+    "mắt"
+  ],
+  "phẳng": [
+    "lặng",
+    "phiu",
+    "đẹp"
+  ],
+  "hữu": [
+    "ích",
+    "nghị",
+    "hiệu",
+    "duyên"
+  ],
+  "chứng": [
+    "minh",
+    "chỉ",
+    "từ",
+    "kiến"
+  ],
+  "cư": [
+    "dân",
+    "trú",
+    "xá"
+  ],
+  "gian": [
+    "nan",
+    "khó",
+    "hàng",
+    "phòng"
+  ],
+  "tộc": [
+    "trưởng",
+    "người"
+  ],
+  "số": [
+    "học",
+    "lượng",
+    "một",
+    "đẹp",
+    "máy",
+    "điện",
+    "mệnh",
+    "phận"
+  ],
+  "thuật": [
+    "ngữ",
+    "toán",
+    "sĩ"
+  ],
+  "nhân": [
+    "dân",
+    "tâm",
+    "lực",
+    "tài",
+    "cách",
+    "vật",
+    "nghĩa",
+    "ái"
+  ],
+  "nghĩa": [
+    "tình",
+    "vụ",
+    "lớn",
+    "hiệp"
+  ],
+  "hướng": [
+    "dẫn",
+    "tới",
+    "dương",
+    "thiện"
+  ],
+  "dẫn": [
+    "đường",
+    "đầu",
+    "chuyện",
+    "dắt"
+  ],
+  "đường": [
+    "phố",
+    "đi",
+    "đời",
+    "dài",
+    "thẳng",
+    "mòn",
+    "nước",
+    "sắt"
+  ],
+  "nắm": [
+    "tay",
+    "bắt",
+    "chắc",
+    "giữ"
+  ],
+  "tay": [
+    "trái",
+    "phải",
+    "nắm",
+    "nghề",
+    "lái",
+    "trong"
+  ],
+  "chân": [
+    "thành",
+    "thật",
+    "tình",
+    "trời",
+    "tay",
+    "lý"
+  ],
+  "mắt": [
+    "sáng",
+    "đẹp",
+    "tròn",
+    "xanh"
+  ],
+  "tròn": [
+    "đầy",
+    "vành",
+    "xoe",
+    "trịa"
+  ],
+  "xanh": [
+    "lá",
+    "dương",
+    "tươi",
+    "biếc",
+    "mướt",
+    "ngát"
+  ],
+  "đỏ": [
+    "tươi",
+    "rực",
+    "thắm",
+    "lửa"
+  ],
+  "vàng": [
+    "son",
+    "tươi",
+    "rực",
+    "bạc",
+    "óng"
+  ],
+  "tím": [
+    "nhạt",
+    "ngát",
+    "mộng"
+  ],
+  "lửa": [
+    "đỏ",
+    "hồng",
+    "trại",
+    "nóng"
+  ],
+  "hồng": [
+    "tâm",
+    "phúc",
+    "đào",
+    "hào"
+  ],
+  "lá": [
+    "cây",
+    "xanh",
+    "rụng",
+    "cờ",
+    "thư"
+  ],
+  "cây": [
+    "xanh",
+    "cối",
+    "cảnh",
+    "trồng",
+    "hoa",
+    "cầu",
+    "đời"
+  ],
+  "trái": [
+    "cây",
+    "tim",
+    "đất",
+    "ngọt",
+    "cấm"
+  ],
+  "tim": [
+    "vàng",
+    "hồng",
+    "đập",
+    "mạch"
+  ],
+  "mưa": [
+    "rào",
+    "phùn",
+    "xuân",
+    "bão",
+    "nắng",
+    "đêm"
+  ],
+  "nắng": [
+    "vàng",
+    "ấm",
+    "sáng",
+    "đẹp",
+    "mai",
+    "hè",
+    "gió"
+  ],
+  "gió": [
+    "mát",
+    "xuân",
+    "mùa",
+    "bão",
+    "lớn",
+    "nhẹ",
+    "biển",
+    "đông"
+  ],
+  "mây": [
+    "trắng",
+    "xanh",
+    "bay",
+    "trời",
+    "hồng",
+    "ngàn",
+    "mù"
+  ],
+  "trắng": [
+    "tinh",
+    "muốt",
+    "xóa",
+    "sáng"
+  ],
+  "bay": [
+    "cao",
+    "xa",
+    "nhảy",
+    "bổng",
+    "lượn"
+  ],
+  "cao": [
+    "cấp",
+    "đẹp",
+    "ngất",
+    "tay",
+    "học",
+    "điểm",
+    "sang",
+    "thủ"
+  ],
+  "xa": [
+    "xôi",
+    "lạ",
+    "gần",
+    "cách",
+    "xưa"
+  ],
+  "gần": [
+    "gũi",
+    "nhà",
+    "nhất",
+    "xa"
+  ],
+  "sâu": [
+    "sắc",
+    "lắng",
+    "xa",
+    "rộng"
+  ],
+  "rộng": [
+    "lớn",
+    "mở",
+    "rãi",
+    "đường"
+  ],
+  "lớn": [
+    "mạnh",
+    "lao",
+    "tuổi",
+    "lên"
+  ],
+  "mở": [
+    "lòng",
+    "đường",
+    "cửa",
+    "rộng",
+    "màn",
+    "đầu",
+    "sách"
+  ],
+  "đầu": [
+    "tiên",
+    "tư",
+    "bếp",
+    "não",
+    "làng",
+    "đời",
+    "hàng"
+  ],
+  "não": [
+    "bộ",
+    "bình",
+    "nhanh"
+  ],
+  "bộ": [
+    "đội",
+    "não",
+    "môn",
+    "máy",
+    "trưởng",
+    "đồ"
+  ],
+  "đội": [
+    "bóng",
+    "nhóm",
+    "ngũ",
+    "trưởng",
+    "hình"
+  ],
+  "bóng": [
+    "đá",
+    "đèn",
+    "mát",
+    "tròn",
+    "cười",
+    "hoa"
+  ],
+  "đá": [
+    "bóng",
+    "quý",
+    "hoa",
+    "cứng",
+    "lạnh"
+  ],
+  "trà": [
+    "xanh",
+    "đào",
+    "sữa",
+    "hoa",
+    "nóng",
+    "đá"
+  ],
+  "bánh": [
+    "chưng",
+    "mì",
+    "ngọt",
+    "tráng",
+    "xe",
+    "nướng"
+  ],
+  "ngọt": [
+    "ngào",
+    "lịm",
+    "lành",
+    "bùi"
+  ],
+  "xe": [
+    "đạp",
+    "máy",
+    "hơi",
+    "buýt",
+    "lửa",
+    "hoa"
+  ],
+  "đèn": [
+    "đường",
+    "lồng",
+    "sáng",
+    "đỏ",
+    "xanh",
+    "vàng",
+    "pin"
+  ],
+  "biển": [
+    "xanh",
+    "cả",
+    "đông",
+    "sóng",
+    "rộng",
+    "bờ",
+    "số"
+  ],
+  "sóng": [
+    "biển",
+    "gió",
+    "xanh",
+    "nước",
+    "lớn"
+  ],
+  "cầu": [
+    "vồng",
+    "nối",
+    "đường",
+    "tay",
+    "chuyện",
+    "tạo"
+  ],
+  "xuân": [
+    "về",
+    "xanh",
+    "ấm",
+    "sang",
+    "tình"
+  ],
+  "hè": [
+    "về",
+    "nắng",
+    "phố",
+    "đỏ"
+  ],
+  "thu": [
+    "về",
+    "sang",
+    "hoạch",
+    "nhập",
+    "tâm",
+    "thập"
+  ],
+  "đông": [
+    "về",
+    "vui",
+    "đủ",
+    "đảo",
+    "lạnh",
+    "nam"
+  ],
+  "lạnh": [
+    "giá",
+    "lẽo",
+    "lùng",
+    "đông"
+  ],
+  "ấm": [
+    "áp",
+    "lòng",
+    "êm",
+    "cúng",
+    "tay"
+  ],
+  "êm": [
+    "đềm",
+    "tai",
+    "ái",
+    "ấm"
+  ],
+  "tai": [
+    "nghe",
+    "mắt",
+    "tiếng",
+    "nạn"
+  ],
+  "nghe": [
+    "nói",
+    "nhạc",
+    "lời",
+    "thấy"
+  ],
+  "tiếng": [
+    "việt",
+    "anh",
+    "cười",
+    "hát",
+    "nói",
+    "đàn",
+    "gió",
+    "mưa",
+    "vang"
+  ],
+  "đàn": [
+    "bầu",
+    "piano",
+    "hát",
+    "nhạc",
+    "chim",
+    "dây"
+  ],
+  "chim": [
+    "hót",
+    "xanh",
+    "én",
+    "bay",
+    "non"
+  ],
+  "non": [
+    "xanh",
+    "sông",
+    "nước",
+    "nớt",
+    "tơ"
+  ],
+  "sông": [
+    "hồng",
+    "lớn",
+    "xanh",
+    "dài",
+    "nước",
+    "quê"
+  ],
+  "quê": [
+    "hương",
+    "nhà",
+    "mình",
+    "người"
+  ],
+  "hương": [
+    "hoa",
+    "trà",
+    "vị",
+    "thơm",
+    "quê",
+    "đồng"
+  ],
+  "thơm": [
+    "ngát",
+    "lừng",
+    "ngon",
+    "phức"
+  ],
+  "ngon": [
+    "miệng",
+    "giấc",
+    "lành",
+    "nhất"
+  ],
+  "giấc": [
+    "mơ",
+    "ngủ",
+    "trưa",
+    "nồng"
+  ],
+  "mơ": [
+    "mộng",
+    "ước",
+    "màng",
+    "đẹp"
+  ],
+  "ước": [
+    "mơ",
+    "mong",
+    "muốn",
+    "lượng",
+    "nguyện"
+  ],
+  "mong": [
+    "đợi",
+    "muốn",
+    "chờ",
+    "nhớ"
+  ],
+  "chờ": [
+    "đợi",
+    "mong",
+    "đón"
+  ],
+  "đợi": [
+    "chờ",
+    "mong",
+    "lâu"
+  ],
+  "lâu": [
+    "dài",
+    "đài",
+    "ngày",
+    "năm"
+  ],
+  "ngày": [
+    "mới",
+    "mai",
+    "vui",
+    "đêm",
+    "tháng",
+    "xưa",
+    "tốt",
+    "nắng"
+  ],
+  "mới": [
+    "mẻ",
+    "lạ",
+    "tinh",
+    "tạo",
+    "đẹp"
+  ],
+  "lạ": [
+    "mắt",
+    "lùng",
+    "tai",
+    "đời",
+    "nhà"
+  ],
+  "cũ": [
+    "kỹ",
+    "xưa",
+    "mềm"
+  ],
+  "xưa": [
+    "cũ",
+    "nay",
+    "kia"
+  ],
+  "nay": [
+    "mai"
+  ],
+  "mai": [
+    "mốt",
+    "vàng",
+    "hoa",
+    "đào",
+    "tới"
+  ],
+  "tháng": [
+    "ngày",
+    "năm",
+    "tám",
+    "chín",
+    "mười"
+  ],
+  "năm": [
+    "mới",
+    "học",
+    "tháng",
+    "xưa",
+    "ngoái",
+    "tới"
+  ],
+  "tết": [
+    "đến",
+    "vui",
+    "xuân",
+    "sum"
+  ],
+  "đến": [
+    "nơi",
+    "thăm",
+    "nhà",
+    "gần",
+    "lượt"
+  ],
+  "nơi": [
+    "chốn",
+    "nào",
+    "xa",
+    "đất"
+  ],
+  "dài": [
+    "hạn",
+    "lâu",
+    "ngày",
+    "đường"
+  ],
+  "nhanh": [
+    "chóng",
+    "tay",
+    "mắt",
+    "nhẹn",
+    "chân",
+    "trí"
+  ],
+  "trí": [
+    "nhớ",
+    "tuệ",
+    "óc",
+    "lực",
+    "thức",
+    "dũng"
+  ],
+  "tuệ": [
+    "minh",
+    "mẫn"
+  ],
+  "mẫn": [
+    "cảm",
+    "tiệp"
+  ],
+  "dũng": [
+    "cảm",
+    "mã",
+    "khí",
+    "sĩ"
+  ],
+  "nhẹn": [
+    "nhàng",
+    "lẹ",
+    "miệng"
+  ],
+  "một": [
+    "lòng",
+    "mình",
+    "nhà",
+    "ngày",
+    "bước"
+  ],
+  "bước": [
+    "đi",
+    "chân",
+    "tiến",
+    "nhảy",
+    "ngoặt",
+    "đầu"
+  ],
+  "tiến": [
+    "bộ",
+    "lên",
+    "tới",
+    "hóa",
+    "thủ",
+    "triển"
+  ],
+  "nhảy": [
+    "múa",
+    "cao",
+    "vọt",
+    "dây",
+    "cầu"
+  ],
+  "múa": [
+    "hát",
+    "rồng",
+    "lân",
+    "đẹp"
+  ],
+  "cỏ": [
+    "xanh",
+    "non",
+    "cây",
+    "hoa",
+    "mềm"
+  ],
+  "mềm": [
+    "mại",
+    "lòng",
+    "mỏng",
+    "nhẹ"
+  ],
+  "mỏng": [
+    "manh",
+    "nhẹ",
+    "lưng"
+  ],
+  "rừng": [
+    "xanh",
+    "cây",
+    "núi",
+    "rậm",
+    "già"
+  ],
+  "núi": [
+    "cao",
+    "non",
+    "rừng",
+    "xanh",
+    "đá",
+    "đôi"
+  ],
+  "sức": [
+    "khỏe",
+    "mạnh",
+    "lực",
+    "sống",
+    "trẻ",
+    "bền"
+  ],
+  "bền": [
+    "bỉ",
+    "vững",
+    "lâu",
+    "lòng"
+  ],
+  "vững": [
+    "vàng",
+    "tâm",
+    "chắc",
+    "bước"
+  ],
+  "chắc": [
+    "chắn",
+    "tay",
+    "lòng",
+    "khỏe"
+  ],
+  "kỷ": [
+    "niệm",
+    "luật",
+    "yếu",
+    "nguyên"
+  ],
+  "luật": [
+    "sư",
+    "lệ",
+    "chơi",
+    "pháp"
+  ],
+  "pháp": [
+    "lý",
+    "luật",
+    "sư"
+  ],
+  "lấp": [
+    "lánh",
+    "đầy",
+    "chỗ"
+  ],
+  "đầy": [
+    "đủ",
+    "ắp",
+    "nhà",
+    "lòng",
+    "tình"
+  ],
+  "đủ": [
+    "đầy",
+    "sức",
+    "dùng",
+    "ăn"
+  ],
+  "từ": [
+    "điển",
+    "vựng",
+    "thiện",
+    "tâm",
+    "giờ",
+    "đầu"
+  ],
+  "điển": [
+    "hình",
+    "tích"
+  ],
+  "thiện": [
+    "tâm",
+    "cảm",
+    "lương",
+    "ý"
+  ],
+  "tú": [
+    "tài",
+    "cầu"
+  ],
+  "anh": [
+    "em",
+    "hùng",
+    "tài",
+    "minh",
+    "văn",
+    "trai"
+  ],
+  "em": [
+    "bé",
+    "gái",
+    "trai",
+    "nhỏ",
+    "út"
+  ],
+  "gái": [
+    "xinh",
+    "đẹp",
+    "ngoan"
+  ],
+  "trai": [
+    "tài",
+    "đẹp",
+    "trẻ",
+    "tốt"
+  ],
+  "xinh": [
+    "đẹp",
+    "xắn",
+    "tươi",
+    "xinh"
+  ],
+  "ngoan": [
+    "ngoãn",
+    "hiền",
+    "giỏi"
+  ],
+  "hiền": [
+    "lành",
+    "hòa",
+    "dịu",
+    "từ"
+  ],
+  "giỏi": [
+    "giang",
+    "lắm",
+    "việc"
+  ],
+  "tài": [
+    "năng",
+    "giỏi",
+    "hoa",
+    "tâm",
+    "trí",
+    "đức",
+    "chính"
+  ],
+  "đức": [
+    "tính",
+    "hạnh",
+    "độ"
+  ],
+  "hạnh": [
+    "phúc",
+    "nhân",
+    "đức"
+  ],
+  "phúc": [
+    "lành",
+    "đức",
+    "lộc",
+    "hậu",
+    "đầy"
+  ],
+  "hậu": [
+    "phương",
+    "giang",
+    "đãi"
+  ],
+  "phương": [
+    "hướng",
+    "pháp",
+    "án",
+    "nam",
+    "đông",
+    "tây",
+    "bắc",
+    "trời"
+  ],
+  "nam": [
+    "nhi",
+    "trung",
+    "đàn",
+    "bộ"
+  ],
+  "bắc": [
+    "cực",
+    "kinh",
+    "hướng"
+  ],
+  "tây": [
+    "nguyên",
+    "phương",
+    "đô"
+  ],
+  "hùng": [
+    "mạnh",
+    "cường",
+    "vĩ",
+    "dũng"
+  ],
+  "vòng": [
+    "tay",
+    "đời",
+    "quanh",
+    "lặp",
+    "tròn",
+    "xanh"
+  ],
+  "quanh": [
+    "năm",
+    "co",
+    "nhà",
+    "đời"
+  ],
+  "khám": [
+    "phá",
+    "bệnh",
+    "sức"
+  ],
+  "phá": [
+    "cách",
+    "lệ",
+    "bỏ",
+    "đảo"
+  ],
+  "bài": [
+    "học",
+    "tập",
+    "hát",
+    "thơ",
+    "văn",
+    "báo",
+    "thi",
+    "giảng"
+  ],
+  "giảng": [
+    "bài",
+    "đường",
+    "viên",
+    "giải",
+    "dạy"
+  ],
+  "dạy": [
+    "học",
+    "dỗ",
+    "bảo",
+    "đời"
+  ],
+  "cơ": [
+    "hội",
+    "thể",
+    "quan",
+    "sở",
+    "trưởng"
+  ],
+  "hội": [
+    "họp",
+    "ngộ",
+    "thảo",
+    "chợ",
+    "đồng",
+    "trường"
+  ],
+  "chợ": [
+    "hoa",
+    "đêm",
+    "tết",
+    "quê",
+    "lớn"
+  ],
+  "sở": [
+    "thích",
+    "hữu",
+    "trường"
+  ],
+  "thích": [
+    "thú",
+    "nghi",
+    "hợp",
+    "ăn",
+    "chơi"
+  ],
+  "thú": [
+    "vị",
+    "vui",
+    "cưng",
+    "nhỏ"
+  ],
+  "vị": [
+    "trí",
+    "giác",
+    "ngọt",
+    "thơm",
+    "khách"
+  ],
+  "tạo": [
+    "hình",
+    "nên",
+    "mới",
+    "tác",
+    "đà"
+  ],
+  "nên": [
+    "thơ",
+    "duyên",
+    "người"
+  ],
+  "duyên": [
+    "dáng",
+    "số",
+    "phận",
+    "tình",
+    "lành"
+  ],
+  "phận": [
+    "sự",
+    "đời",
+    "duyên"
+  ],
+  "tối": [
+    "ưu",
+    "đa",
+    "nay",
+    "sáng",
+    "đêm"
+  ],
+  "ưu": [
+    "tiên",
+    "điểm",
+    "tú",
+    "ái"
+  ],
+  "tiên": [
+    "phong",
+    "cảnh",
+    "tinh"
+  ],
+  "phong": [
+    "cảnh",
+    "phú",
+    "cách",
+    "thái",
+    "trào",
+    "độ"
+  ],
+  "phú": [
+    "quý",
+    "hào"
+  ],
+  "sắc": [
+    "đẹp",
+    "màu",
+    "sảo",
+    "tươi",
+    "xuân",
+    "bén"
+  ],
+  "bén": [
+    "duyên",
+    "nhọn",
+    "tay"
+  ],
+  "mùa": [
+    "xuân",
+    "hè",
+    "thu",
+    "đông",
+    "hoa",
+    "gió",
+    "mưa",
+    "nắng"
+  ],
+  "hóa": [
+    "học",
+    "trang",
+    "thân",
+    "giải",
+    "đơn"
+  ],
+  "đơn": [
+    "giản",
+    "vị",
+    "thân",
+    "độc"
+  ],
+  "giản": [
+    "đơn",
+    "dị",
+    "lược"
+  ],
+  "dị": [
+    "dạng",
+    "thường"
+  ],
+  "sẵn": [
+    "sàng",
+    "lòng",
+    "có"
+  ],
+  "óc": [
+    "sáng",
+    "nhanh"
+  ],
+  "sao": [
+    "băng",
+    "sáng",
+    "trời",
+    "đêm",
+    "mai",
+    "hoa",
+    "đẹp"
+  ],
+  "băng": [
+    "giá",
+    "tan",
+    "đường",
+    "rừng"
+  ],
+  "giá": [
+    "trị",
+    "lạnh",
+    "cả",
+    "thành"
+  ],
+  "trị": [
+    "giá",
+    "liệu",
+    "an"
+  ],
+  "kiên": [
+    "nhẫn",
+    "trì",
+    "định",
+    "cường"
+  ],
+  "nhẫn": [
+    "nại",
+    "tâm",
+    "cưới",
+    "vàng"
+  ],
+  "trì": [
+    "hoãn",
+    "chậm"
+  ],
+  "nhịp": [
+    "điệu",
+    "sống",
+    "tim",
+    "cầu",
+    "chân",
+    "thở"
+  ],
+  "thở": [
+    "phào",
+    "dài",
+    "nhẹ"
+  ],
+  "vươn": [
+    "lên",
+    "xa",
+    "vai",
+    "tới",
+    "mình"
+  ],
+  "lên": [
+    "đường",
+    "cao",
+    "ngôi",
+    "tiếng",
+    "lớp",
+    "mạng",
+    "bờ"
+  ],
+  "ngôi": [
+    "sao",
+    "nhà",
+    "vua",
+    "trường"
+  ],
+  "vua": [
+    "chúa",
+    "bài",
+    "trò"
+  ],
+  "chúa": [
+    "tể",
+    "đảo"
+  ],
+  "đảo": [
+    "xanh",
+    "lớn",
+    "nhỏ",
+    "hoa",
+    "ngọc"
+  ],
+  "ngọc": [
+    "trai",
+    "bích",
+    "quý",
+    "ngà",
+    "lan"
+  ],
+  "lan": [
+    "tỏa",
+    "man",
+    "hoa",
+    "rừng"
+  ],
+  "tỏa": [
+    "sáng",
+    "hương",
+    "nắng"
+  ],
+  "hạt": [
+    "giống",
+    "ngọc",
+    "mưa",
+    "gạo",
+    "nắng"
+  ],
+  "giống": [
+    "hoa",
+    "cây",
+    "tốt",
+    "nhau"
+  ],
+  "gạo": [
+    "trắng",
+    "thơm",
+    "nếp",
+    "mới"
+  ],
+  "rực": [
+    "rỡ",
+    "sáng",
+    "lửa",
+    "hồng"
+  ],
+  "kể": [
+    "chuyện",
+    "tên",
+    "lại"
+  ],
+  "cá": [
+    "chép",
+    "vàng",
+    "heo",
+    "tính",
+    "nhân"
+  ],
+  "bầu": [
+    "trời",
+    "bạn",
+    "không",
+    "tâm",
+    "cử"
+  ],
+  "không": [
+    "gian",
+    "khí",
+    "tưởng",
+    "ngừng",
+    "tính"
+  ],
+  "ngừng": [
+    "nghỉ",
+    "tay",
+    "bước"
+  ],
+  "nghỉ": [
+    "ngơi",
+    "hè",
+    "tết",
+    "chơi",
+    "làm",
+    "trưa",
+    "phép"
+  ],
+  "ngơi": [
+    "tay",
+    "lòng",
+    "nghỉ"
+  ],
+  "phép": [
+    "tính",
+    "màu",
+    "toán",
+    "thuật",
+    "lạ"
+  ],
+  "đúng": [
+    "đắn",
+    "lúc",
+    "giờ",
+    "lời",
+    "cách",
+    "hẹn"
+  ],
+  "lúc": [
+    "nào",
+    "đầu",
+    "khó",
+    "vui"
+  ],
+  "hẹn": [
+    "gặp",
+    "hò",
+    "ước",
+    "giờ"
+  ],
+  "gặp": [
+    "gỡ",
+    "nhau",
+    "mặt",
+    "may",
+    "bạn"
+  ],
+  "may": [
+    "mắn",
+    "vá",
+    "áo",
+    "quá"
+  ],
+  "mắn": [
+    "mùi",
+    "may"
+  ],
+  "áo": [
+    "dài",
+    "mới",
+    "ấm",
+    "đẹp",
+    "mưa",
+    "xanh"
+  ],
+  "dịu": [
+    "dàng",
+    "êm",
+    "mát",
+    "lòng"
+  ],
+  "dàng": [
+    "dụm",
+    "dịu"
+  ],
+  "lắng": [
+    "nghe",
+    "đọng",
+    "sâu",
+    "lòng"
+  ],
+  "đọng": [
+    "lại",
+    "nước",
+    "sương"
+  ],
+  "sương": [
+    "mù",
+    "sớm",
+    "mai",
+    "gió",
+    "đêm"
+  ],
+  "sớm": [
+    "mai",
+    "tối",
+    "trưa",
+    "hôm"
+  ],
+  "hôm": [
+    "nay",
+    "qua",
+    "sau",
+    "tới"
+  ],
+  "qua": [
+    "đời",
+    "lại",
+    "ngày",
+    "cầu",
+    "đường"
+  ],
+  "sau": [
+    "này",
+    "đó",
+    "cùng"
+  ],
+  "cùng": [
+    "nhau",
+    "chơi",
+    "lòng",
+    "đường"
+  ],
+  "giữ": [
+    "gìn",
+    "lời",
+    "tâm",
+    "chữ",
+    "ấm"
+  ],
+  "chữ": [
+    "viết",
+    "ký",
+    "tâm",
+    "tình",
+    "cái",
+    "nghĩa",
+    "học",
+    "đẹp"
+  ],
+  "viết": [
+    "lách",
+    "bài",
+    "văn",
+    "chữ",
+    "thư",
+    "sách"
+  ],
+  "thư": [
+    "giãn",
+    "viện",
+    "tình",
+    "mục",
+    "từ",
+    "tay"
+  ],
+  "giãn": [
+    "nở",
+    "cách",
+    "lòng"
+  ],
+  "nở": [
+    "hoa",
+    "rộ",
+    "cười",
+    "nụ"
+  ],
+  "nụ": [
+    "cười",
+    "hoa",
+    "hồng",
+    "tươi"
+  ],
+  "chọn": [
+    "lọc",
+    "lựa",
+    "bạn",
+    "đường",
+    "ngày"
+  ],
+  "lựa": [
+    "chọn",
+    "lời",
+    "ý"
+  ],
+  "lọc": [
+    "nước",
+    "lừa",
+    "bỏ"
+  ],
+  "sạch": [
+    "sẽ",
+    "đẹp",
+    "bóng",
+    "tinh"
+  ],
+  "gọn": [
+    "gàng",
+    "nhẹ",
+    "đẹp"
+  ],
+  "chăm": [
+    "chỉ",
+    "học",
+    "sóc",
+    "làm",
+    "chút"
+  ],
+  "sóc": [
+    "trăng",
+    "nâu",
+    "nhỏ"
+  ],
+  "chỉ": [
+    "số",
+    "đường",
+    "bảo",
+    "huy",
+    "dẫn",
+    "tâm"
+  ],
+  "huy": [
+    "chương",
+    "hoàng",
+    "hiệu",
+    "động"
+  ],
+  "chương": [
+    "trình",
+    "mới",
+    "sách",
+    "hồi"
+  ],
+  "hoàng": [
+    "hôn",
+    "kim",
+    "tử",
+    "cung",
+    "đế",
+    "mai"
+  ],
+  "hôn": [
+    "lễ",
+    "nhân",
+    "gió"
+  ],
+  "kim": [
+    "cương",
+    "chỉ",
+    "loại",
+    "cổ",
+    "tuyến"
+  ],
+  "cương": [
+    "quyết",
+    "trực",
+    "vị"
+  ],
+  "quyết": [
+    "tâm",
+    "định",
+    "liệt",
+    "đấu",
+    "đoán",
+    "chí"
+  ],
+  "tử": [
+    "tế",
+    "tâm",
+    "vi",
+    "cung"
+  ],
+  "cung": [
+    "đường",
+    "điện",
+    "cấp",
+    "bậc",
+    "trăng",
+    "cầu"
+  ],
+  "cấp": [
+    "bậc",
+    "tốc",
+    "độ",
+    "cao",
+    "cứu",
+    "phép"
+  ],
+  "tốc": [
+    "độ",
+    "hành",
+    "chiến"
+  ],
+  "chiến": [
+    "thắng",
+    "đấu",
+    "trường",
+    "công",
+    "hữu",
+    "lược"
+  ],
+  "thắng": [
+    "lợi",
+    "lớn",
+    "cuộc",
+    "tình",
+    "cảnh"
+  ],
+  "lợi": [
+    "ích",
+    "thế",
+    "hại",
+    "nhuận"
+  ],
+  "ích": [
+    "lợi",
+    "nước"
+  ],
+  "cuộc": [
+    "sống",
+    "đời",
+    "chơi",
+    "thi",
+    "vui",
+    "họp",
+    "chiến"
+  ],
+  "lược": [
+    "đồ",
+    "vàng",
+    "sử"
+  ],
+  "sử": [
+    "dụng",
+    "sách",
+    "ký",
+    "liệu"
+  ],
+  "đồ": [
+    "chơi",
+    "dùng",
+    "ăn",
+    "học",
+    "họa",
+    "lễ",
+    "nghề"
+  ],
+  "họa": [
+    "sĩ",
+    "đồ",
+    "tiết"
+  ],
+  "tiết": [
+    "kiệm",
+    "học",
+    "mục",
+    "trời",
+    "ấu"
+  ],
+  "mục": [
+    "tiêu",
+    "lục",
+    "đích",
+    "từ",
+    "đồng"
+  ],
+  "tiêu": [
+    "biểu",
+    "chuẩn",
+    "dùng",
+    "điểm",
+    "hóa",
+    "đề"
+  ],
+  "chuẩn": [
+    "bị",
+    "mực",
+    "xác",
+    "đoán"
+  ],
+  "bị": [
+    "động",
+    "thương"
+  ],
+  "mực": [
+    "in",
+    "xanh",
+    "tím",
+    "đỏ",
+    "đường",
+    "nước"
+  ],
+  "đích": [
+    "thực",
+    "danh",
+    "đến",
+    "tới"
+  ],
+  "danh": [
+    "dự",
+    "hiệu",
+    "sách",
+    "nhân",
+    "tiếng",
+    "từ"
+  ],
+  "dự": [
+    "án",
+    "định",
+    "tính",
+    "báo",
+    "tiệc",
+    "kiến"
+  ],
+  "tiệc": [
+    "tùng",
+    "vui",
+    "trà",
+    "cưới"
+  ],
+  "cưới": [
+    "hỏi",
+    "xin"
+  ],
+  "xin": [
+    "chào",
+    "lỗi",
+    "phép",
+    "lộc"
+  ],
+  "lỗi": [
+    "lầm",
+    "nhỏ",
+    "hẹn",
+    "thời"
+  ],
+  "lầm": [
+    "tưởng",
+    "lỗi",
+    "lạc"
+  ],
+  "lạc": [
+    "quan",
+    "lối",
+    "đường",
+    "thú",
+    "hoa",
+    "hậu"
+  ],
+  "lối": [
+    "đi",
+    "sống",
+    "vào",
+    "mòn",
+    "tắt",
+    "chơi"
+  ],
+  "vào": [
+    "đời",
+    "nhà",
+    "lớp",
+    "học",
+    "việc",
+    "chơi"
+  ],
+  "ra": [
+    "đời",
+    "trường",
+    "vào",
+    "mắt",
+    "hoa",
+    "đường"
+  ],
+  "đi": [
+    "học",
+    "chơi",
+    "làm",
+    "đường",
+    "xa",
+    "đến",
+    "cùng",
+    "bộ"
+  ],
+  "về": [
+    "nhà",
+    "quê",
+    "đêm",
+    "chiều",
+    "sau"
+  ],
+  "chiều": [
+    "tím",
+    "tối",
+    "hè",
+    "thu",
+    "mưa",
+    "nắng",
+    "đông",
+    "qua"
+  ],
+  "bờ": [
+    "biển",
+    "sông",
+    "cát",
+    "đê",
+    "vai"
+  ],
+  "cát": [
+    "trắng",
+    "vàng",
+    "bụi"
+  ],
+  "vai": [
+    "trò",
+    "gánh",
+    "kề",
+    "trái"
+  ],
+  "gánh": [
+    "hàng",
+    "đội",
+    "vác"
+  ],
+  "kề": [
+    "vai",
+    "bên",
+    "cận"
+  ],
+  "bên": [
+    "cạnh",
+    "nhau",
+    "trong",
+    "ngoài",
+    "trời"
+  ],
+  "trong": [
+    "sáng",
+    "lành",
+    "vắt",
+    "lòng",
+    "trẻ",
+    "nhà"
+  ],
+  "ngoài": [
+    "trời",
+    "đời",
+    "phố",
+    "đảo"
+  ],
+  "cạnh": [
+    "tranh",
+    "nhau",
+    "bên"
+  ],
+  "tranh": [
+    "tài",
+    "đấu",
+    "luận",
+    "ảnh",
+    "hoa",
+    "chấp",
+    "cổ"
+  ],
+  "cổ": [
+    "tích",
+    "điển",
+    "động",
+    "xưa",
+    "phố",
+    "vũ",
+    "phần"
+  ],
+  "vũ": [
+    "trụ",
+    "điệu",
+    "khí",
+    "công",
+    "hội"
+  ],
+  "trụ": [
+    "cột",
+    "sở",
+    "trì"
+  ],
+  "cột": [
+    "đèn",
+    "mốc",
+    "sống"
+  ],
+  "mốc": [
+    "thời",
+    "son"
+  ],
+  "son": [
+    "môi",
+    "vàng",
+    "sắt",
+    "phấn"
+  ],
+  "sắt": [
+    "đá",
+    "thép",
+    "son"
+  ],
+  "thép": [
+    "xanh",
+    "tốt"
+  ],
+  "đắc": [
+    "ý",
+    "lợi",
+    "tâm",
+    "lực"
+  ],
+  "tuyệt": [
+    "đẹp",
+    "vời",
+    "tác",
+    "đối",
+    "mật",
+    "diệu"
+  ],
+  "vời": [
+    "vợi"
+  ],
+  "đối": [
+    "đáp",
+    "đầu",
+    "tác",
+    "thoại",
+    "mặt",
+    "xử",
+    "tượng",
+    "diện"
+  ],
+  "thoại": [
+    "cổ"
+  ],
+  "diện": [
+    "mạo",
+    "tích",
+    "kiến",
+    "đẹp"
+  ],
+  "mạo": [
+    "hiểm",
+    "danh"
+  ],
+  "hiểm": [
+    "trở",
+    "họa",
+    "nghèo"
+  ],
+  "trở": [
+    "lại",
+    "về",
+    "nên",
+    "thành",
+    "tay"
+  ],
+  "thảo": [
+    "luận",
+    "mộc",
+    "nguyên",
+    "tâm"
+  ],
+  "mộc": [
+    "mạc",
+    "lan",
+    "bài",
+    "châu"
+  ],
+  "châu": [
+    "báu",
+    "ngọc",
+    "lục",
+    "đảo"
+  ],
+  "báu": [
+    "vật"
+  ],
+  "tương": [
+    "lai",
+    "tác",
+    "ứng",
+    "thích",
+    "đối",
+    "phản"
+  ],
+  "lai": [
+    "lịch",
+    "tạo"
+  ],
+  "lịch": [
+    "sự",
+    "sử",
+    "trình",
+    "lãm",
+    "hẹn"
+  ],
+  "lãm": [
+    "cảnh"
+  ],
+  "tín": [
+    "hiệu",
+    "nhiệm",
+    "tâm",
+    "dụng"
+  ],
+  "nhiệm": [
+    "vụ",
+    "kỳ",
+    "màu",
+    "sở"
+  ],
+  "vụ": [
+    "việc",
+    "mùa",
+    "án"
+  ]
+}
