@@ -187,6 +187,81 @@ class SoundEngine {
     osc.start(now);
     osc.stop(now + 0.06);
   }
+
+  /** Soft wooden "cạch" sound for moving a Chess or Xiangqi piece */
+  public playBoardMove(variant: 'chess' | 'xiangqi' = 'chess'): void {
+    const ctx = this.getContext();
+    if (!ctx) return;
+    const now = ctx.currentTime;
+    const osc = ctx.createOscillator();
+    const gain = ctx.createGain();
+    osc.type = variant === 'xiangqi' ? 'triangle' : 'sine';
+    const startFreq = variant === 'xiangqi' ? 290 : 360;
+    osc.frequency.setValueAtTime(startFreq, now);
+    osc.frequency.exponentialRampToValueAtTime(110, now + 0.065);
+    gain.gain.setValueAtTime(0.14, now);
+    gain.gain.exponentialRampToValueAtTime(0.001, now + 0.075);
+    osc.connect(gain);
+    gain.connect(ctx.destination);
+    osc.start(now);
+    osc.stop(now + 0.08);
+  }
+
+  /** Sharper heavier wooden strike for capturing a piece */
+  public playBoardCapture(variant: 'chess' | 'xiangqi' = 'chess'): void {
+    const ctx = this.getContext();
+    if (!ctx) return;
+    const now = ctx.currentTime;
+    const osc = ctx.createOscillator();
+    const overtone = ctx.createOscillator();
+    const gain = ctx.createGain();
+    osc.type = 'triangle';
+    osc.frequency.setValueAtTime(variant === 'xiangqi' ? 240 : 320, now);
+    osc.frequency.exponentialRampToValueAtTime(68, now + 0.11);
+    overtone.type = 'square';
+    overtone.frequency.setValueAtTime(variant === 'xiangqi' ? 760 : 620, now);
+    overtone.frequency.exponentialRampToValueAtTime(190, now + 0.045);
+    const overGain = ctx.createGain();
+    overGain.gain.setValueAtTime(0.05, now);
+    overGain.gain.exponentialRampToValueAtTime(0.001, now + 0.05);
+    gain.gain.setValueAtTime(0.19, now);
+    gain.gain.exponentialRampToValueAtTime(0.001, now + 0.12);
+    osc.connect(gain);
+    overtone.connect(overGain);
+    overGain.connect(ctx.destination);
+    gain.connect(ctx.destination);
+    osc.start(now);
+    overtone.start(now);
+    osc.stop(now + 0.13);
+    overtone.stop(now + 0.06);
+  }
+
+  /** Double wooden knock for castling */
+  public playBoardCastle(): void {
+    this.playBoardMove('chess');
+    window.setTimeout(() => this.playBoardMove('chess'), 95);
+  }
+
+  /** Crisp dramatic alert cue when putting opponent in check */
+  public playBoardCheck(variant: 'chess' | 'xiangqi' = 'chess'): void {
+    const ctx = this.getContext();
+    if (!ctx) return;
+    const now = ctx.currentTime;
+    const notes = variant === 'xiangqi' ? [392, 587.33] : [523.25, 783.99];
+    notes.forEach((freq, i) => {
+      const t = now + i * 0.075;
+      const osc = ctx.createOscillator();
+      const gain = ctx.createGain();
+      osc.type = variant === 'xiangqi' ? 'triangle' : 'sine';
+      osc.frequency.setValueAtTime(freq, t);
+      gain.gain.setValueAtTime(0.12, t);
+      gain.gain.exponentialRampToValueAtTime(0.001, t + 0.18);
+      osc.connect(gain);
+      gain.connect(ctx.destination);
+      osc.start(t);
+      osc.stop(t + 0.19);
+    });
+  }
 }
 
 export const soundEngine = new SoundEngine();

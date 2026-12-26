@@ -19,6 +19,8 @@ import { SpeedMathGame } from '../games/SpeedMathGame';
 
 const NoiTuGame = React.lazy(() => import('../games/noi-tu'));
 const SchulteGame = React.lazy(() => import('../games/schulte-table'));
+const CoVuaGame = React.lazy(() => import('../games/co-vua'));
+const CoTuongGame = React.lazy(() => import('../games/co-tuong'));
 
 interface GameShellProps {
   gameId: GameId;
@@ -73,7 +75,7 @@ export const GameShell: React.FC<GameShellProps> = ({
 
   // Keyboard shortcuts: Enter/Space to start intro, Esc to pause
   useEffect(() => {
-    if (gameId === 'noi-tu' || gameId === 'bang-schulte') return;
+    if (gameId === 'noi-tu' || gameId === 'bang-schulte' || gameId === 'co-vua' || gameId === 'co-tuong') return;
     const onKeyDown = (e: KeyboardEvent) => {
       if (phase === 'intro' && (e.key === 'Enter' || e.key === ' ')) {
         e.preventDefault();
@@ -189,6 +191,8 @@ export const GameShell: React.FC<GameShellProps> = ({
         return <SpeedMathGame {...commonProps} />;
       case 'noi-tu':
       case 'bang-schulte':
+      case 'co-vua':
+      case 'co-tuong':
         return null;
     }
   };
@@ -233,6 +237,58 @@ export const GameShell: React.FC<GameShellProps> = ({
         }
       >
         <SchulteGame
+          onSaveResult={(result) => {
+            onFinishSession(result);
+          }}
+          onComplete={(result) => {
+            onFinishSession(result);
+            onExit();
+          }}
+          onExit={onExit}
+        />
+      </React.Suspense>
+    );
+  }
+
+  if (gameId === 'co-vua') {
+    return (
+      <React.Suspense
+        fallback={
+          <div className="flex flex-col items-center justify-center min-h-[100dvh] md:min-h-full bg-[#F8FAFC] dark:bg-[#0F172A] text-slate-700 dark:text-slate-200 gap-3 px-6">
+            <BrainyMascot mood="think" size={88} />
+            <p className="text-sm font-bold text-[#6366F1] dark:text-indigo-300">
+              Đang xếp bàn Cờ Vua...
+            </p>
+          </div>
+        }
+      >
+        <CoVuaGame
+          onSaveResult={(result) => {
+            onFinishSession(result);
+          }}
+          onComplete={(result) => {
+            onFinishSession(result);
+            onExit();
+          }}
+          onExit={onExit}
+        />
+      </React.Suspense>
+    );
+  }
+
+  if (gameId === 'co-tuong') {
+    return (
+      <React.Suspense
+        fallback={
+          <div className="flex flex-col items-center justify-center min-h-[100dvh] md:min-h-full bg-[#F8FAFC] dark:bg-[#0F172A] text-slate-700 dark:text-slate-200 gap-3 px-6">
+            <BrainyMascot mood="think" size={88} />
+            <p className="text-sm font-bold text-[#6366F1] dark:text-indigo-300">
+              Đang bày bàn Cờ Tướng...
+            </p>
+          </div>
+        }
+      >
+        <CoTuongGame
           onSaveResult={(result) => {
             onFinishSession(result);
           }}

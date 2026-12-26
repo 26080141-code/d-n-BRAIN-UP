@@ -1,0 +1,162 @@
+[
+  {
+    "id": "cp_001",
+    "title": "Đòn chiếu hàng ngang",
+    "difficulty": 1,
+    "fen": "6k1/5ppp/8/8/8/8/5PPP/3R2K1 w - - 0 1",
+    "solution": ["d1d8"],
+    "hint": "Đưa quân Xe lên hàng cuối cùng để khóa chặt Vua Đen."
+  },
+  {
+    "id": "cp_002",
+    "title": "Nụ hôn của Hậu",
+    "difficulty": 1,
+    "fen": "6k1/5ppp/6p1/6Q1/8/8/6PP/6K1 w - - 0 1",
+    "solution": ["g5d8"],
+    "hint": "Đi thẳng lên hàng cuối nơi Vua Đen không có lối thoát."
+  },
+  {
+    "id": "cp_003",
+    "title": "Chiếu bí học trò 4 nước",
+    "difficulty": 1,
+    "fen": "r1bqkb1r/pppp1ppp/2n2n2/4p2Q/2B1P3/8/PPPP1PPP/RNB1K1NR w KQkq - 4 4",
+    "solution": ["h5f7"],
+    "hint": "Tượng và Hậu cùng nhắm vào ô Tốt yếu nhất sát cạnh Vua Đen!"
+  },
+  {
+    "id": "cp_004",
+    "title": "Chiếu bí ngộp thở",
+    "difficulty": 1,
+    "fen": "6rk/6pp/7N/8/8/8/6PP/6K1 w - - 0 1",
+    "solution": ["h6f7"],
+    "hint": "Vua Đen bị kẹt kín sau hàng quân mình; một cú nhảy của Mã sẽ kết thúc ván đấu."
+  },
+  {
+    "id": "cp_005",
+    "title": "Cặp Xe kẹp biên",
+    "difficulty": 1,
+    "fen": "k7/1R6/8/8/8/8/R7/6K1 w - - 0 1",
+    "solution": ["a2a7"],
+    "hint": "Đẩy Xe còn lại áp sát Vua Đen ngay cạnh biên."
+  },
+  {
+    "id": "cp_006",
+    "title": "Chiếu hết góc h8",
+    "difficulty": 1,
+    "fen": "5r1k/5Qpp/8/8/8/8/6PP/6K1 w - - 0 1",
+    "solution": ["f7f8"],
+    "hint": "Đánh thẳng vào Xe bảo vệ góc cuối cùng."
+  },
+  {
+    "id": "cp_007",
+    "title": "Xe và Vua phối hợp",
+    "difficulty": 1,
+    "fen": "6k1/8/6K1/8/8/8/8/3R4 w - - 0 1",
+    "solution": ["d1d8"],
+    "hint": "Vua Trắng đang chiếm giữ vị trí đối diện hoàn hảo để Xe khóa hàng 8."
+  },
+  {
+    "id": "cp_008",
+    "title": "Áp sát của Hậu có Vua hỗ trợ",
+    "difficulty": 1,
+    "fen": "7k/5Q2/6K1/8/8/8/8/8 w - - 0 1",
+    "solution": ["f7g7"],
+    "hint": "Dưới sự che chở của Vua Trắng, Hậu chỉ cần tiến sát ngay cạnh Vua Đen."
+  },
+  {
+    "id": "cp_009",
+    "title": "Đòn Tốt hỗ trợ Hậu",
+    "difficulty": 1,
+    "fen": "6k1/5Qpp/6P1/8/8/8/7P/6K1 w - - 0 1",
+    "solution": ["f7e8"],
+    "hint": "Vua Đen bị khóa cứng bởi quân Tốt tiến cao; Hậu lên hàng 8 kết liễu."
+  },
+  {
+    "id": "cp_010",
+    "title": "Xe bảo vệ hàng cuối",
+    "difficulty": 1,
+    "fen": "k7/8/1K6/8/8/8/8/7R w - - 0 1",
+    "solution": ["h1h8"],
+    "hint": "Vua Trắng khóa chặt cột b, Xe chỉ việc lao thẳng lên hàng 8."
+  },
+  {
+    "id": "cp_011",
+    "title": "Đòn hi sinh Hậu hàng cuối",
+    "difficulty": 2,
+    "fen": "4r1k1/5ppp/8/8/8/8/3Q1PPP/3R2K1 w - - 0 1",
+    "solution": ["d2d8", "e8d8", "d1d8"],
+    "hint": "Hi sinh Hậu để Xe phía sau xông lên tung đòn dứt điểm hàng ngang!"
+  },
+  {
+    "id": "cp_012",
+    "title": "Song Xe thang máy",
+    "difficulty": 2,
+    "fen": "4k3/8/8/8/8/1R6/R7/6K1 w - - 0 1",
+    "solution": ["a2a7", "e8d8", "b3b8"],
+    "hint": "Cắt hàng ngang số 7 trước, nước sau Xe còn lại chiếu bí."
+  },
+  {
+    "id": "cp_013",
+    "title": "Bẫy Xe đổi Hậu chiếu bí",
+    "difficulty": 2,
+    "fen": "5rk1/5ppp/8/8/8/4Q3/4RPPP/6K1 w - - 0 1",
+    "solution": ["e3e8", "f8e8", "e2e8"],
+    "hint": "Mạnh dạn hi sinh Hậu trên cột e để Xe phía sau chiếu hết."
+  },
+  {
+    "id": "cp_014",
+    "title": "Hi sinh Hậu xuyên cánh",
+    "difficulty": 2,
+    "fen": "r5k1/5ppp/8/8/8/8/4QPPP/4R1K1 w - - 0 1",
+    "solution": ["e2e8", "a8e8", "e1e8"],
+    "hint": "Dũng cảm hi sinh Hậu lên hàng cuối để mở đường cho Xe chiếu bí!"
+  },
+  {
+    "id": "cp_015",
+    "title": "Hai Xe ép góc",
+    "difficulty": 2,
+    "fen": "7k/8/8/8/8/2R5/1R6/6K1 w - - 0 1",
+    "solution": ["b2b7", "h8g8", "c3c8"],
+    "hint": "Cắt đứt hàng 7 rồi tung đòn kết liễu ở hàng 8."
+  },
+  {
+    "id": "cp_016",
+    "title": "Đòn ăn Hậu không phòng bị",
+    "difficulty": 3,
+    "fen": "r3k3/8/8/4q3/8/5N2/6PP/6K1 w - - 0 1",
+    "solution": ["f3e5"],
+    "hint": "Mã Trắng có thể nhảy bắt ngay quân mạnh nhất của đối thủ."
+  },
+  {
+    "id": "cp_017",
+    "title": "Đòn chĩa đôi trung tâm",
+    "difficulty": 3,
+    "fen": "4k3/8/8/3q4/8/2N5/6PP/6K1 w - - 0 1",
+    "solution": ["c3d5"],
+    "hint": "Nhảy Mã đúng trung tâm ăn gọn Hậu Đen đang sơ hở."
+  },
+  {
+    "id": "cp_018",
+    "title": "Đòn xiên Xe vào Hậu",
+    "difficulty": 3,
+    "fen": "4q2k/8/8/8/8/8/4R3/6K1 w - - 0 1",
+    "solution": ["e2e8"],
+    "hint": "Tấn công thẳng cột dọc e để bắt gọn quân giá trị cao nhất."
+  },
+  {
+    "id": "cp_019",
+    "title": "Bắt Xe bằng đòn chiếu Hậu",
+    "difficulty": 3,
+    "fen": "r3k3/8/8/8/8/8/4Q3/6K1 w - - 0 1",
+    "solution": ["e2e4"],
+    "hint": "Một nước chéo từ trung tâm vừa chiếu Vua vừa ngắm thẳng Xe ở góc!"
+  },
+  {
+    "id": "cp_020",
+    "title": "Đòn ăn Xe có hậu thuẫn",
+    "difficulty": 3,
+    "fen": "4k3/4r3/8/8/8/8/4Q3/4R1K1 w - - 0 1",
+    "solution": ["e2e7"],
+    "hint": "Hậu Trắng có sự yểm trợ chắc chắn từ Xe phía sau trên cột e."
+  }
+]

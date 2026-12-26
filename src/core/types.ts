@@ -4,6 +4,8 @@ export type GameId =
   | 'vua-tieng-viet'
   | 'noi-tu'
   | 'caro-ai'
+  | 'co-vua'
+  | 'co-tuong'
   | 'chimp-test'
   | 'memory-grid'
   | 'stroop'

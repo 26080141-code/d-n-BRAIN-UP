@@ -164,7 +164,7 @@ export function pickDailyGames(dateKey: string): GameId[] {
   for (let i = 0; i < dateKey.length; i++) {
     hash = (hash * 31 + dateKey.charCodeAt(i)) >>> 0;
   }
-  const logicPool: GameId[] = ['vua-tieng-viet', 'noi-tu', 'caro-ai'];
+  const logicPool: GameId[] = ['vua-tieng-viet', 'noi-tu', 'caro-ai', 'co-vua', 'co-tuong'];
   const memoryPool: GameId[] = ['chimp-test', 'memory-grid'];
   const reflexPool: GameId[] = ['stroop', 'speed-math', 'bang-schulte'];
 

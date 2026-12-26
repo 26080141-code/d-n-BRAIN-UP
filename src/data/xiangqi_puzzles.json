@@ -1,0 +1,138 @@
+[
+  {
+    "id": "xq_001",
+    "title": "Xe đâm đáy chiếu bí",
+    "difficulty": 1,
+    "fen": "3k5/R8/9/9/9/9/9/1R7/9/5K3 w",
+    "solution": [{ "from": [7, 1], "to": [0, 1] }],
+    "hint": "Đẩy Xe còn lại thẳng lên hàng đáy sát cung Tướng Đen!"
+  },
+  {
+    "id": "xq_002",
+    "title": "Đơn Xe khóa chặt hàng đáy",
+    "difficulty": 1,
+    "fen": "3k5/R8/9/9/9/9/9/1R7/9/4K4 w",
+    "solution": [{ "from": [7, 1], "to": [0, 1] }],
+    "hint": "Tuyến hàng 1 đã bị khóa cứng; đưa Xe còn lại đâm thẳng hàng đáy!"
+  },
+  {
+    "id": "xq_003",
+    "title": "Song Xe thác sát",
+    "difficulty": 1,
+    "fen": "4k4/R8/9/9/9/9/9/1R7/9/3K5 w",
+    "solution": [{ "from": [7, 1], "to": [0, 1] }],
+    "hint": "Đưa chiếc Xe phía dưới lên khóa hàng đáy cùng đồng đội."
+  },
+  {
+    "id": "xq_004",
+    "title": "Sát chiêu Tốt Đỏ áp cung",
+    "difficulty": 1,
+    "fen": "4k4/4P4/4P4/9/9/9/9/9/9/3K5 w",
+    "solution": [{ "from": [1, 4], "to": [0, 4] }],
+    "hint": "Tiến thẳng quân Tốt dẫn đầu để kết liễu Tướng Đen!"
+  },
+  {
+    "id": "xq_005",
+    "title": "Tốt sát cung phối hợp Xe",
+    "difficulty": 1,
+    "fen": "3k5/4P4/9/9/9/9/9/9/9/2R1K4 w",
+    "solution": [{ "from": [9, 2], "to": [0, 2] }],
+    "hint": "Xe Đỏ lao lên hàng đáy trong khi Tốt Đỏ chặn đứng đường rút của Tướng Đen."
+  },
+  {
+    "id": "xq_006",
+    "title": "Pháo đầu yểm trợ Xe",
+    "difficulty": 1,
+    "fen": "3k5/3a5/9/9/9/9/9/R8/9/4K4 w",
+    "solution": [{ "from": [7, 0], "to": [0, 0] }],
+    "hint": "Tướng Đỏ giữ chặt cột giữa; Xe lao thẳng hàng đáy khiến Tướng Đen hết đường."
+  },
+  {
+    "id": "xq_007",
+    "title": "Tốt ngang kết liễu",
+    "difficulty": 1,
+    "fen": "3k5/2PP5/3P5/9/9/9/9/9/9/4K4 w",
+    "solution": [{ "from": [1, 3], "to": [0, 3] }],
+    "hint": "Quân Tốt ngay trước mặt Tướng Đen chỉ cần tiến một bước quyết định!"
+  },
+  {
+    "id": "xq_008",
+    "title": "Xe cánh phải khóa biên",
+    "difficulty": 1,
+    "fen": "5k3/R8/9/9/9/9/9/8R/9/3K5 w",
+    "solution": [{ "from": [7, 8], "to": [0, 8] }],
+    "hint": "Đẩy Xe sát biên phải lên hàng 0 khi Xe kia đã khóa cứng hàng 1!"
+  },
+  {
+    "id": "xq_009",
+    "title": "Song Xe liên hoàn 2 nước",
+    "difficulty": 2,
+    "fen": "4k4/9/9/9/9/9/9/R8/1R7/3K5 w",
+    "solution": [
+      { "from": [8, 1], "to": [1, 1] },
+      { "from": [0, 4], "to": [0, 5] },
+      { "from": [7, 0], "to": [0, 0] }
+    ],
+    "hint": "Đẩy một Xe cắt hàng 1 trước rồi dùng Xe kia đâm đáy chiếu bí."
+  },
+  {
+    "id": "xq_010",
+    "title": "Song Xe dồn cung từ trái",
+    "difficulty": 2,
+    "fen": "3k5/9/9/9/9/9/9/R8/1R7/5K3 w",
+    "solution": [
+      { "from": [8, 1], "to": [1, 1] },
+      { "from": [0, 3], "to": [0, 4] },
+      { "from": [7, 0], "to": [0, 0] }
+    ],
+    "hint": "Đưa một Xe cắt hàng 1 ép Tướng Đen dạt sang phải rồi sát cục."
+  },
+  {
+    "id": "xq_011",
+    "title": "Cặp Xe ép góc phải",
+    "difficulty": 2,
+    "fen": "5k3/9/9/9/9/9/9/8R/7R1/3K5 w",
+    "solution": [
+      { "from": [8, 7], "to": [1, 7] },
+      { "from": [0, 5], "to": [0, 4] },
+      { "from": [7, 8], "to": [0, 8] }
+    ],
+    "hint": "Chặn hàng trên bằng một Xe trước, nước sau Xe biên phải đâm đáy."
+  },
+  {
+    "id": "xq_012",
+    "title": "Song Xe ép góc 2 nước",
+    "difficulty": 2,
+    "fen": "5k3/9/9/9/9/9/9/R8/1R7/3K5 w",
+    "solution": [
+      { "from": [8, 1], "to": [1, 1] },
+      { "from": [0, 5], "to": [0, 4] },
+      { "from": [7, 0], "to": [0, 0] }
+    ],
+    "hint": "Chặn ngang hàng 1 trước rồi đẩy Xe cánh trái đâm đáy dứt điểm."
+  },
+  {
+    "id": "xq_013",
+    "title": "Đoạt Xe giữa bằng Xe thẳng",
+    "difficulty": 3,
+    "fen": "4k4/9/4r4/9/9/9/9/9/4R4/3K5 w",
+    "solution": [{ "from": [8, 4], "to": [2, 4] }],
+    "hint": "Xe Đen đang đứng trơ trọi trên trục giữa — lao thẳng lên đoạt quân!"
+  },
+  {
+    "id": "xq_014",
+    "title": "Pháo bắn xuyên ngòi đoạt Xe",
+    "difficulty": 3,
+    "fen": "3k5/9/9/4r4/9/4p4/9/4C4/9/4K4 w",
+    "solution": [{ "from": [7, 4], "to": [3, 4] }],
+    "hint": "Pháo Đỏ muốn ăn Xe Đen thì cần có đúng 1 quân làm ngòi chắn giữa."
+  },
+  {
+    "id": "xq_015",
+    "title": "Mã nhảy bắt Xe chiến thuật",
+    "difficulty": 3,
+    "fen": "4k4/9/9/9/4r4/9/3N5/9/9/3K5 w",
+    "solution": [{ "from": [6, 3], "to": [4, 4] }],
+    "hint": "Quan sát kỹ chân Mã xem có thoáng không rồi tung cú nhảy ăn Xe!"
+  }
+]

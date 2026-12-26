@@ -14,6 +14,8 @@ export function createInitialState(): PlayerState {
       'vua-tieng-viet': 0,
       'noi-tu': 0,
       'caro-ai': 0,
+      'co-vua': 0,
+      'co-tuong': 0,
       'chimp-test': 0,
       'memory-grid': 0,
       stroop: 0,

@@ -68,6 +68,30 @@ export const GameStickerTile: React.FC<{
         </div>
       ),
     },
+    'co-vua': {
+      bg: 'from-indigo-500 via-indigo-600 to-slate-800',
+      icon: (
+        <div className="relative flex items-center justify-center w-full h-full">
+          <div className="grid grid-cols-2 w-10 h-10 rounded-lg overflow-hidden opacity-35">
+            <span className="bg-white" />
+            <span className="bg-indigo-950" />
+            <span className="bg-indigo-950" />
+            <span className="bg-white" />
+          </div>
+          <Crown className="absolute w-7 h-7 text-amber-300 drop-shadow" />
+        </div>
+      ),
+    },
+    'co-tuong': {
+      bg: 'from-indigo-600 via-violet-600 to-rose-600',
+      icon: (
+        <div className="relative flex items-center justify-center w-full h-full">
+          <div className="w-10 h-10 rounded-full bg-[#FFF8EB] border-[3px] border-rose-600 shadow flex items-center justify-center">
+            <span className="text-rose-600 font-extrabold text-lg leading-none">帥</span>
+          </div>
+        </div>
+      ),
+    },
     'chimp-test': {
       bg: 'from-emerald-400 via-emerald-500 to-teal-600',
       icon: (

@@ -47,6 +47,36 @@ export const GAMES: GameMeta[] = [
     maxExpectedRawScore: 260,
   },
   {
+    id: 'co-vua',
+    title: 'Cờ Vua',
+    shortDesc: 'Cờ Thế 5 phút & đấu Bot 4 mức ELO',
+    pillar: 'logic',
+    instructions: [
+      'Chạm quân cờ để xem các ô hợp lệ rồi chạm ô đích để di chuyển.',
+      'Giải nhanh Cờ Thế hoặc đấu trí cùng Bot Brainy chuẩn luật FIDE!',
+    ],
+    durationLabel: '8×8 · Cờ Thế & Bot ELO',
+    accentBg: 'from-indigo-500 to-blue-700',
+    accentDark: 'bg-indigo-700',
+    badgeColor: '#6366F1',
+    maxExpectedRawScore: 300,
+  },
+  {
+    id: 'co-tuong',
+    title: 'Cờ Tướng',
+    shortDesc: 'Cờ Tàn sát chiêu · Đổi chữ Hán/Việt',
+    pillar: 'logic',
+    instructions: [
+      'Chạm quân cờ đặt tại giao điểm để xem đường đi hợp lệ trên bàn 10×9.',
+      'Nhấn nút Hán | Việt bất cứ lúc nào để đổi hiển thị tên quân cực tiện!',
+    ],
+    durationLabel: '10×9 · Cờ Tàn & Bot AI',
+    accentBg: 'from-violet-600 to-rose-600',
+    accentDark: 'bg-indigo-600',
+    badgeColor: '#6366F1',
+    maxExpectedRawScore: 310,
+  },
+  {
     id: 'chimp-test',
     title: 'Thử thách Tinh tinh',
     shortDesc: 'Nhớ vị trí số ngay khi bị che',
@@ -135,12 +165,6 @@ export const UPCOMING_GAMES: UpcomingGameMeta[] = [
     title: 'Ai là gián điệp',
     shortDesc: 'Suy luận tìm điểm khác biệt',
     pillar: 'logic',
-  },
-  {
-    id: 'co-vua',
-    title: 'Cờ Vua',
-    shortDesc: 'Giải thế cờ tàn & đấu trí AI',
-    pillar: 'memory',
   },
 ];
 
